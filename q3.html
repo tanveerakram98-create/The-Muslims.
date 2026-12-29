@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="icon" type="image/jpg" href="image.jpg">
+<title>The Muslims</title>
+</head>
+<body>
+<h1 class="gradient-heading">The Muslim</h1>
+<body bgcolor="lightblue">
+<style>
+  .gradient-heading {
+    font-size: 3rem;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(90deg, #ff3b30, #ff9500, #ffcc00, #34c759, #007aff, #af52de);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+</style>
+<style>
+  .word-colorful-h2 {
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+    text-align: center;
+    margin: 16px 0;
+  }
+  .word-colorful-h2 .w1 { color: #ff6b6b; }
+  .word-colorful-h2 .w2 { color: #feca57; }
+  .word-colorful-h2 .w3 { color: #1dd1a1; 3
+</style>
+
+<h2 class="word-colorful-h2">
+  <span class="w1">Chapter</span>
+  <span class="w2">Of</span>
+  <span class="w3">Zabur</span>
+</h2>
+<style>
+  .centered-list {
+    list-style-position: inside;
+    text-align: center;
+    padding: 0;
+    margin: 0 auto;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  .centered-list li {
+    margin: 8px 0;
+  }
+</style>
+
+<ul class="centered-list">
+  <li>Chapters 1–41 Personal prayers, trust, and struggles</li>
+  <li>Chapter 42-72 Repentance and community prayers</li>
+  <li>Chapter 73-89 Seeking justice and reflection</li>
+  <li>Chapter 90-106 God's eternal kingship and refuge</li>
+  <li>Chapter 107-150 Thanksgiving, pilgrimage, and praise</li>
+</ul>
+<style>
+  .word-colorful-h2 {
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+    text-align: center;
+    margin: 16px 0;
+  }
+  .word-colorful-h2 .w1 { color: #ff6b6b; }
+  .word-colorful-h2 .w2 { color: #feca57; }
+  .word-colorful-h2 .w3 { color: #1dd1a1; }
+  .word-colorful-h2  .w4 { color: #007aff; }
+  
+</style>
+
+<h2 class="word-colorful-h2">
+  <span class="w1">Fun</span>
+  <span class="w2">Fact</span>
+  <span class="w3">Of</span>
+  <span class="w4">Zabur</span>
+</h2>
+<p>it is the only book composed entirely of prayers, hymns, and songs meant to be sung with musical instruments rather than legal laws or historical narratives.</p>
+<style>
+  .zabur-card {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 2rem;
+    max-width: 520px;
+    width: 90%;
+    margin: 0 auto;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  }
+
+  .zabur-colorful-title {
+    font-size: 2rem;
+    margin: 0 0 1.2rem;
+    background: linear-gradient(90deg, #38bdf8, #818cf8, #f472b6, #fbbf24);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .zabur-book-display {
+    min-height: 170px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+  }
+
+  .zabur-fade-out {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  .zabur-book-name {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #38bdf8;
+    margin-bottom: 0.3rem;
+  }
+
+  .zabur-chapter-span {
+    font-size: 0.95rem;
+    color: #fbbf24;
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+  }
+
+  .zabur-book-theme {
+    font-size: 1rem;
+    color: #cbd5e1;
+    line-height: 1.5;
+    margin-bottom: 0.8rem;
+  }
+
+  .zabur-highlight-verse {
+    font-style: italic;
+    font-size: 0.9rem;
+    color: #94a3b8;
+  }
+
+  .zabur-controls {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 0.6rem;
+  }
+
+  .zabur-controls button {
+    background: #334155;
+    color: #f8fafc;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+  }
+
+  .zabur-controls button:hover {
+    background: #475569;
+  }
+</style>
+
+<div class="zabur-card">
+  <h1 class="zabur-colorful-title">The Five Books of Zabur</h1>
+
+  <div id="zaburBookDisplay" class="zabur-book-display">
+    <div id="zaburBookName" class="zabur-book-name">Book I</div>
+    <div id="zaburChapterSpan" class="zabur-chapter-span">Chapters 1 – 41</div>
+    <div id="zaburBookTheme" class="zabur-book-theme">Personal prayers, trust in God during opposition, and lament.</div>
+    <div id="zaburHighlightVerse" class="zabur-highlight-verse">"The righteous will inherit the land and dwell in it forever." (Zabur 37:29)</div>
+  </div>
+
+  <div class="zabur-controls">
+    <button type="button" onclick="prevZaburBook()">◀ Prev</button>
+    <button type="button" id="zaburToggleBtn" onclick="toggleZaburRotation()">Pause</button>
+    <button type="button" onclick="nextZaburBook()">Next ▶</button>
+  </div>
+</div>
+
+<script>
+  (function () {
+    const zaburBooks = [
+      {
+        name: "Book I",
+        chapters: "Chapters 1 – 41",
+        theme: "Personal prayers, trust in God during opposition, and lament (mostly Dawud).",
+        verse: '"The righteous will inherit the land and dwell in it forever." — Zabur 37:29'
+      },
+      {
+        name: "Book II",
+        chapters: "Chapters 42 – 72",
+        theme: "National prayers, repentance, and reaching out to all nations.",
+        verse: '"Create in me a pure heart, O God, and renew a steadfast spirit within me." — Zabur 51:10'
+      },
+      {
+        name: "Book III",
+        chapters: "Chapters 73 – 89",
+        theme: "Cries for justice, reflection on hardship, and temple worship.",
+        verse: '"How lovely is Your dwelling place, Lord Almighty!" — Zabur 84:1'
+      },
+      {
+        name: "Book IV",
+        chapters: "Chapters 90 – 106",
+        theme: "God's eternal kingship, refuge, and sovereignty (opens with Musa).",
+        verse: '"Lord, You have been our dwelling place throughout all generations." — Zabur 90:1'
+      },
+      {
+        name: "Book V",
+        chapters: "Chapters 107 – 150",
+        theme: "Thanksgiving, pilgrimage songs, and celebratory Hallelujah praise.",
+        verse: '"Let everything that has breath praise the Lord." — Zabur 150:6'
+      }
+    ];
+
+    let currentIndex = 0;
+    let isPlaying = true;
+    let intervalId = setInterval(window.nextZaburBook, 3500);
+
+    function renderBook(index) {
+      const display = document.getElementById("zaburBookDisplay");
+      if (!display) return;
+      display.classList.add("zabur-fade-out");
+
+      setTimeout(() => {
+        const item = zaburBooks[index];
+        document.getElementById("zaburBookName").textContent = item.name;
+        document.getElementById("zaburChapterSpan").textContent = item.chapters;
+        document.getElementById("zaburBookTheme").textContent = item.theme;
+        document.getElementById("zaburHighlightVerse").textContent = item.verse;
+        display.classList.remove("zabur-fade-out");
+      }, 300);
+    }
+
+    window.nextZaburBook = function () {
+      currentIndex = (currentIndex + 1) % zaburBooks.length;
+      renderBook(currentIndex);
+    };
+
+    window.prevZaburBook = function () {
+      currentIndex = (currentIndex - 1 + zaburBooks.length) % zaburBooks.length;
+      renderBook(currentIndex);
+    };
+
+    window.toggleZaburRotation = function () {
+      const btn = document.getElementById("zaburToggleBtn");
+      if (isPlaying) {
+        clearInterval(intervalId);
+        btn.textContent = "Resume";
+      } else {
+        intervalId = setInterval(window.nextZaburBook, 3500);
+        btn.textContent = "Pause";
+      }
+      isPlaying = !isPlaying;
+    };
+  })();
+</script>
+<style type="text/css">
+body{text-align: canter;}
+button{border-radius:10px; padding:10px; width:190px; font-weight:bold; font-size:25px}
+button a{text-docoration:none}
+</style>
+<button><a href="q4.html">Learn About Injil</a></button>
+</body>
+</html>

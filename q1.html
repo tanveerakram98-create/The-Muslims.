@@ -1,0 +1,1695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/jpg" href="image.jpg">
+<style>
+  .islamic-section {
+    padding: 70px 24px;
+    background: none;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+  }
+
+  .islamic-container {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .main-heading {
+    text-align: center;
+    font-family: "Georgia", serif;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    margin: 0 0 18px;
+    color: #ffffff;
+  }
+
+  /* Clean Category Links */
+  .category-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px 32px;
+    padding: 12px 0;
+  }
+
+  .cat-btn {
+    background: none;
+    border: none;
+    padding: 4px 0;
+    cursor: pointer;
+    color: #90e0ef;
+    font-family: inherit;
+    font-size: 1.15rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    transition: color 0.2s ease;
+  }
+
+  .cat-btn:hover,
+  .cat-btn.active {
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 8px;
+    text-decoration-thickness: 2px;
+  }
+
+  /* Hidden by default until a category is clicked */
+  .topic-block {
+    display: none;
+    margin-top: 44px;
+    padding-top: 36px;
+    border-top: 1.5px solid rgba(72, 202, 228, 0.35);
+  }
+
+  .topic-block.active {
+    display: block;
+  }
+
+  .topic-arabic {
+    font-size: 1.6rem;
+    color: #48cae4;
+    margin-bottom: 4px;
+  }
+
+  .topic-title {
+    font-family: "Georgia", serif;
+    font-size: 1.9rem;
+    color: #ffffff;
+    margin: 0 0 24px;
+  }
+
+  .entry {
+    margin-bottom: 24px;
+  }
+
+  .entry:last-child {
+    margin-bottom: 0;
+  }
+
+  .entry-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #90e0ef;
+    margin: 0 0 8px;
+  }
+
+  .entry-arabic {
+    font-size: 1.75rem;
+    line-height: 2;
+    direction: rtl;
+    text-align: right;
+    color: #ffffff;
+    margin: 8px 0;
+  }
+
+  .entry-text {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #e5e5e5;
+    margin: 0 0 6px;
+  }
+
+  .entry-ref {
+    font-size: 0.9rem;
+    color: #48cae4;
+    font-style: italic;
+  }
+
+  /* Clean Table for Memorization Plan */
+  .plan-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+  }
+
+  .plan-table th,
+  .plan-table td {
+    text-align: left;
+    padding: 14px 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 1rem;
+  }
+
+  .plan-table th {
+    color: #90e0ef;
+    font-size: 1.05rem;
+    border-bottom: 2px solid #48cae4;
+  }
+
+  .plan-table td {
+    color: #e5e5e5;
+  }
+</style>
+
+<section class="islamic-section">
+  <div class="islamic-container">
+    <h2 class="main-heading">Islamic Categories</h2>
+
+    <!-- Only Category Links Show Initially -->
+    <nav class="category-nav">
+      <button type="button" class="cat-btn" onclick="showTopic('memorization', this)">Memorization Plan</button>
+      <button type="button" class="cat-btn" onclick="showTopic('quran', this)">The Quran</button>
+      <button type="button" class="cat-btn" onclick="showTopic('tajweed', this)">Tajweed Rules</button>
+      <button type="button" class="cat-btn" onclick="showTopic('hadith', this)">Hadith</button>
+      <button type="button" class="cat-btn" onclick="showTopic('duas', this)">Daily Duas</button>
+      <button type="button" class="cat-btn" onclick="showTopic('pillars', this)">Pillars of Islam</button>
+      <button type="button" class="cat-btn" onclick="showTopic('prophets', this)">Stories of the Prophets</button>
+    </nav>
+
+    <!-- 1. Memorization Plan -->
+    <div id="memorization" class="topic-block">
+      <div class="topic-arabic">خطة حفظ القرآن الكريم</div>
+      <h3 class="topic-title">Quran Memorization Plan (Hifz Schedule)</h3>
+      <p class="entry-text">A structured daily routine using the 3x3 repetition method: read the verse 3 times looking at the Mushaf, recite 3 times from memory, and connect it to the previous verse.</p>
+
+      <table class="plan-table">
+        <thead>
+          <tr>
+            <th>Schedule</th>
+            <th>Target</th>
+            <th>Focus &amp; Revision</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Week 1</strong></td>
+            <td>Surah Al-Fatihah &amp; An-Nas to Al-Ikhlas</td>
+            <td>7 short Surahs (1–2 Surahs per day) + recite in daily prayers</td>
+          </tr>
+          <tr>
+            <td><strong>Week 2</strong></td>
+            <td>Surah Al-Masad to Al-Fil</td>
+            <td>6 Surahs (Surahs 111–105) + revise Week 1 every morning</td>
+          </tr>
+          <tr>
+            <td><strong>Week 3</strong></td>
+            <td>Surah Al-Humazah to At-Takathur</td>
+            <td>3 Surahs (Surahs 104–102) + 15-minute full review on Friday</td>
+          </tr>
+          <tr>
+            <td><strong>Week 4</strong></td>
+            <td>Surah Al-Qari'ah to Al-Zalzalah</td>
+            <td>3 Surahs (Surahs 101–99) + complete Juz Amma final 16 Surahs test</td>
+          </tr>
+          <tr>
+            <td><strong>Daily Routine</strong></td>
+            <td>After Fajr (20 mins) &amp; After Maghrib (15 mins)</td>
+            <td>Morning for new verses; evening strictly for past revision</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 2. The Quran -->
+    <div id="quran" class="topic-block">
+      <div class="topic-arabic">القرآن الكريم</div>
+      <h3 class="topic-title">The Quran</h3>
+
+      <div class="entry">
+        <div class="entry-title">Surah Al-Fatihah (The Opening)</div>
+        <div class="entry-arabic">بِسْمِ اللَّهِ الرَّحْمَـٰنِ الرَّحِيمِ ﴿١﴾ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ﴿٢﴾ الرَّحْمَـٰنِ الرَّحِيمِ ﴿٣﴾ مَالِكِ يَوْمِ الدِّينِ ﴿٤﴾ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ﴿٥﴾ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ﴿٦﴾ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ ﴿٧﴾</div>
+        <p class="entry-text">In the name of Allah, the Entirely Merciful, the Especially Merciful. All praise is due to Allah, Lord of the worlds. The Entirely Merciful, the Especially Merciful, Sovereign of the Day of Recompense. It is You we worship and You we ask for help. Guide us to the straight path—the path of those upon whom You have bestowed favor, not of those who have evoked Your anger or of those who are astray.</p>
+        <div class="entry-ref">Quran 1:1–7</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-title">Surah Al-Ikhlas (The Sincerity)</div>
+        <div class="entry-arabic">قُلْ هُوَ اللَّهُ أَحَدٌ ﴿١﴾ اللَّهُ الصَّمَدُ ﴿٢﴾ لَمْ يَلِدْ وَلَمْ يُولَدْ ﴿٣﴾ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ﴿٤﴾</div>
+        <p class="entry-text">Say, "He is Allah, [who is] One, Allah, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent."</p>
+        <div class="entry-ref">Quran 112:1–4</div>
+      </div>
+    </div>
+
+    <!-- 3. Tajweed Rules -->
+    <div id="tajweed" class="topic-block">
+      <div class="topic-arabic">أحكام التجويد</div>
+      <h3 class="topic-title">Tajweed Rules</h3>
+
+      <div class="entry">
+        <div class="entry-title">Qalqalah (Echoing Bounce)</div>
+        <div class="entry-arabic">قُطْبُ جَدٍّ — قْ طْ بْ جْ دْ</div>
+        <p class="entry-text">When any of the five letters (Qaf, Taa, Baa, Jeem, Dal) carries a Sukoon or is stopped on at the end of an ayah, pronounce it with a clear echoing bounce.</p>
+        <div class="entry-ref">Example: قُلْ هُوَ اللَّهُ أَحَدْ (Ahad)</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-title">Ghunnah (Nasalization)</div>
+        <div class="entry-arabic">إِنَّ — ثُمَّ</div>
+        <p class="entry-text">Hold a clear nasal sound for two beats whenever Noon (نّ) or Meem (مّ) has a Shaddah.</p>
+        <div class="entry-ref">Example: إِنَّ اللَّهَ مَعَ الصَّابِرِينَ (Inna)</div>
+      </div>
+    </div>
+
+    <!-- 4. Hadith -->
+    <div id="hadith" class="topic-block">
+      <div class="topic-arabic">الحديث النبوي</div>
+      <h3 class="topic-title">Authentic Hadith</h3>
+
+      <div class="entry">
+        <div class="entry-title">Actions Are by Intentions</div>
+        <div class="entry-arabic">إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى</div>
+        <p class="entry-text">The Messenger of Allah (peace be upon him) said: "Actions are only by intentions, and every person will have only what they intended."</p>
+        <div class="entry-ref">Sahih al-Bukhari 1</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-title">Learning &amp; Teaching the Quran</div>
+        <div class="entry-arabic">خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ</div>
+        <p class="entry-text">The Prophet (peace be upon him) said: "The best among you are those who learn the Quran and teach it."</p>
+        <div class="entry-ref">Sahih al-Bukhari 5027</div>
+      </div>
+    </div>
+
+    <!-- 5. Daily Duas -->
+    <div id="duas" class="topic-block">
+      <div class="topic-arabic">الأدعية والأذكار</div>
+      <h3 class="topic-title">Daily Duas &amp; Adhkar</h3>
+
+      <div class="entry">
+        <div class="entry-title">Dua Before Studying or Memorizing</div>
+        <div class="entry-arabic">رَبِّ زِدْنِي عِلْمًا</div>
+        <p class="entry-text">My Lord, increase me in knowledge. (Rabbi zidni 'ilma)</p>
+        <div class="entry-ref">Quran 20:114</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-title">Dua for Goodness in Both Worlds</div>
+        <div class="entry-arabic">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</div>
+        <p class="entry-text">Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire.</p>
+        <div class="entry-ref">Quran 2:201</div>
+      </div>
+    </div>
+
+    <!-- 6. Pillars of Islam -->
+    <div id="pillars" class="topic-block">
+      <div class="topic-arabic">أركان الإسلام</div>
+      <h3 class="topic-title">The Five Pillars of Islam</h3>
+
+      <div class="entry">
+        <div class="entry-title">1. Shahada (Declaration of Faith)</div>
+        <p class="entry-text">Testifying that there is no deity worthy of worship except Allah, and Muhammad is the Messenger of Allah.</p>
+      </div>
+      <div class="entry">
+        <div class="entry-title">2. Salah (Five Daily Prayers)</div>
+        <p class="entry-text">Establishing the five daily obligatory prayers: Fajr, Dhuhr, Asr, Maghrib, and Isha.</p>
+      </div>
+      <div class="entry">
+        <div class="entry-title">3. Zakat (Obligatory Charity)</div>
+        <p class="entry-text">Giving 2.5% of qualifying annual wealth to support those in need.</p>
+      </div>
+      <div class="entry">
+        <div class="entry-title">4. Sawm (Fasting in Ramadan)</div>
+        <p class="entry-text">Fasting from dawn until sunset during the sacred month of Ramadan.</p>
+      </div>
+      <div class="entry">
+        <div class="entry-title">5. Hajj (Pilgrimage to Makkah)</div>
+        <p class="entry-text">Performing the pilgrimage to the Kaaba in Makkah once in a lifetime for those who are able.</p>
+      </div>
+    </div>
+
+    <!-- 7. Stories of the Prophets -->
+    <div id="prophets" class="topic-block">
+      <div class="topic-arabic">قصص الأنبياء</div>
+      <h3 class="topic-title">Stories of the Prophets</h3>
+
+      <div class="entry">
+        <div class="entry-title">Prophet Ibrahim (Abraham)</div>
+        <p class="entry-text">Honored as Khalilullah (the Friend of Allah), Prophet Ibrahim demonstrated complete devotion and trust in Allah through every test.</p>
+      </div>
+      <div class="entry">
+        <div class="entry-title">Prophet Musa (Moses)</div>
+        <p class="entry-text">Stood with unwavering faith before Pharaoh, reminding his people: "Indeed, with me is my Lord; He will guide me." (Quran 26:62)</p>
+      </div>
+      <div class="entry">
+        <div class="entry-title">Prophet Yusuf (Joseph)</div>
+        <p class="entry-text">Endured betrayal and hardship with patience and integrity, ultimately forgiving his brothers and uniting his family.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  function showTopic(topicId, btn) {
+    const target = document.getElementById(topicId);
+    const isAlreadyOpen = target.classList.contains("active");
+
+    document.querySelectorAll(".topic-block").forEach(block => block.classList.remove("active"));
+    document.querySelectorAll(".cat-btn").forEach(button => button.classList.remove("active"));
+
+    if (!isAlreadyOpen) {
+      target.classList.add("active");
+      btn.classList.add("active");
+    }
+  }
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Muslim</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+      background-color: #262626;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23333333' stroke-width='1.5'%3E%3Cpolygon points='60,12 72,32 95,25 88,48 108,60 88,72 95,95 72,88 60,108 48,88 25,95 32,72 12,60 32,48 25,25 48,32'/%3E%3Ccircle cx='60' cy='60' r='16'/%3E%3Cpath d='M0,60 L12,60 M108,60 L120,60 M60,0 L60,12 M60,108 L60,120'/%3E%3Ccircle cx='0' cy='0' r='22'/%3E%3Ccircle cx='120' cy='0' r='22'/%3E%3Ccircle cx='0' cy='120' r='22'/%3E%3Ccircle cx='120' cy='120' r='22'/%3E%3Cpath d='M25,25 L0,0 M95,25 L120,0 M25,95 L0,120 M95,95 L120,120'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 120px 120px;
+      color: #f3f4f6;
+    }
+
+    /* Colorful H1 */
+    .colorful-h1 {
+      font-size: 42px;
+      font-weight: 800;
+      text-align: center;
+      margin-bottom: 12px;
+      display: inline-block;
+      background-image: linear-gradient(90deg, #ff6b6b, #ffd93d, #6bcb77, #4d96ff, #c77dff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+    }
+
+    .category-section {
+      width: 100%;
+      max-width: 960px;
+      text-align: center;
+    }
+
+    .category-section p.subtitle {
+      color: #a1a1aa;
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    /* Video Box */
+    .video-box {
+      width: 100%;
+      max-width: 960px;
+      margin-bottom: 36px;
+      background: rgba(30, 30, 32, 0.9);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+      text-align: center;
+    }
+
+    .video-box video {
+      width: 100%;
+      max-height: 400px;
+      border-radius: 12px;
+      object-fit: cover;
+      display: block;
+      background-color: #18181b;
+    }
+
+    .video-caption {
+      margin-top: 12px;
+      font-size: 14px;
+      color: #d4af37;
+      font-weight: 600;
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .category-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 36px 24px;
+      background: rgba(30, 30, 32, 0.9);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      border-radius: 16px;
+      color: #f3f4f6;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+      cursor: pointer;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .category-card:hover {
+      transform: translateY(-6px);
+      border-color: #d4af37;
+      box-shadow: 0 16px 36px rgba(212, 175, 55, 0.2);
+    }
+
+    .category-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      margin-bottom: 18px;
+    }
+
+    .category-card h3 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #d4af37;
+    }
+
+    .category-card span {
+      font-size: 14px;
+      color: #d4d4d8;
+      line-height: 1.5;
+    }
+
+    /* Inside Category Items View */
+    .items-view {
+      display: none;
+      width: 100%;
+      max-width: 960px;
+      text-align: left;
+    }
+
+    .items-view.active {
+      display: block;
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 24px;
+      padding: 10px 18px;
+      background: rgba(30, 30, 32, 0.9);
+      border: 1px solid #d4af37;
+      border-radius: 10px;
+      color: #d4af37;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .back-btn:hover {
+      background: rgba(212, 175, 55, 0.15);
+    }
+
+    .items-header {
+      margin-bottom: 24px;
+    }
+
+    .items-header h2 {
+      font-size: 28px;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .items-header p {
+      color: #a1a1aa;
+      font-size: 15px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .product-card {
+      background: rgba(30, 30, 32, 0.92);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(1, 32, 23,4.5);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      border-color: #d4af37;
+    }
+
+    .product-emoji {
+      font-size: 42px;
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .product-card h3 {
+      font-size: 18px;
+      color: #d4af37;
+      margin-bottom: 8px;
+    }
+
+    .product-card p {
+      font-size: 14px;
+      color: #d4d4d8;
+      line-height: 1.5;
+      margin-bottom: 14px;
+    }
+
+    .product-meta {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 20px;
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+<h1 style="font-size: 42px; font-weight: 800; text-align: top; display: inline-block; background-image: linear-gradient(90deg, #ff6b6b, #ffd93d, #6bcb77, #4d96ff, #c77dff); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;">
+ The Muslim
+</h1>
+<style>
+  .quran-stage {
+    perspective: 1000px;
+    width: 180px;
+    height: 240px;
+    margin: 40px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .quran-book {
+    width: 160px;
+    height: 220px;
+    position: relative;
+    transform-style: preserve-3d;
+    animation: spinQuran 9s linear infinite;
+  }
+
+  .quran-book:hover {
+    animation-play-state: paused;
+  }
+
+  /* Front & Back Covers */
+  .quran-face {
+    position: absolute;
+    width: 160px;
+    height: 220px;
+    border-radius: 4px 12px 12px 4px;
+    background: linear-gradient(135deg, #0b4628, #052916);
+    border: 2px solid #d4af37;
+    box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.7);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 14px;
+    backface-visibility: visible;
+  }
+
+  .quran-front {
+    transform: translateZ(16px);
+  }
+
+  .quran-back {
+    transform: rotateY(180deg) translateZ(16px);
+    border-radius: 12px 4px 4px 12px;
+  }
+
+  /* Gold Inner Frame & Calligraphy Medallion */
+  .quran-frame {
+    width: 100%;
+    height: 100%;
+    border: 1.5px solid rgba(212, 175, 55, 0.75);
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 8px;
+  }
+
+  .quran-medallion {
+    width: 82px;
+    height: 82px;
+    border-radius: 50%;
+    border: 2px solid #d4af37;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.18), transparent);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f3d266;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+  }
+
+  .quran-label {
+    margin-top: 12px;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #d4af37;
+    font-weight: 600;
+  }
+
+  /* Book Spine */
+  .quran-spine {
+    position: absolute;
+    width: 32px;
+    height: 220px;
+    left: -16px;
+    background: linear-gradient(90deg, #041f11, #0d522f, #041f11);
+    border: 1.5px solid #d4af37;
+    transform: rotateY(-90deg);
+  }
+
+  /* Gold-Edged Pages (Right Side) */
+  .quran-pages {
+    position: absolute;
+    width: 30px;
+    height: 212px;
+    top: 4px;
+    right: -13px;
+    background: repeating-linear-gradient(
+      90deg,
+      #f5ebd6 0px,
+      #f5ebd6 2px,
+      #c9a227 2px,
+      #c9a227 3px
+    );
+    transform: rotateY(90deg);
+    border-radius: 2px;
+  }
+
+  @keyframes spinQuran {
+    0% {
+      transform: rotateX(10deg) rotateY(0deg);
+    }
+    100% {
+      transform: rotateX(10deg) rotateY(360deg);
+    }
+  }
+</style>
+
+<div class="quran-stage">
+  <div class="quran-book">
+    <!-- Front Cover -->
+    <div class="quran-face quran-front">
+      <div class="quran-frame">
+        <div class="quran-medallion">القرآن<br>الكريم</div>
+        <div class="quran-label">Al-Quran</div>
+      </div>
+    </div>
+
+    <!-- Back Cover -->
+    <div class="quran-face quran-back">
+      <div class="quran-frame">
+        <div class="quran-medallion">۞</div>
+      </div>
+    </div>
+
+    <!-- Spine & Pages -->
+    <div class="quran-spine"></div>
+    <div class="quran-pages"></div>
+  </div>
+</div>
+<img src="q1.jpeg">
+<h2>What is the Quran?</h2>
+<p>The Quran is the last book sent from Allah. This last book was revealed on Prophet Muhammad(PBUH) There are 114 surah in the Quran.</p>
+<h1 style="font-size: 42px; font-weight: 800; text-align: top; display: inline-block; background-image: linear-gradient(90deg, #ff6b6b, #ffd93d, #6bcb77, #4d96ff, #c77dff); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;">
+ Names of the surah in the Quran
+</h1>
+<ul class="surah-list">
+  <li>1. Al-Fatihah (The Opening) - الفاتحة - 7 Ayahs</li>
+  <li>2. Al-Baqarah (The Cow) - البقرة - 286 Ayahs</li>
+  <li>3. Ali 'Imran (Family of Imran) - آل عمران - 200 Ayahs</li>
+  <li>4. An-Nisa (The Women) - النساء - 176 Ayahs</li>
+  <li>5. Al-Ma'idah (The Table Spread) - المائدة - 120 Ayahs</li>
+  <li>6. Al-An'am (The Cattle) - الأنعام - 165 Ayahs</li>
+  <li>7. Al-A'raf (The Heights) - الأعراف - 206 Ayahs</li>
+  <li>8. Al-Anfal (The Spoils of War) - الأنفال - 75 Ayahs</li>
+  <li>9. At-Tawbah (The Repentance) - التوبة - 129 Ayahs</li>
+  <li>10. Yunus (Jonah) - يونس - 109 Ayahs</li>
+  <li>11. Hud (Hud) - هود - 123 Ayahs</li>
+  <li>12. Yusuf (Joseph) - يوسف - 111 Ayahs</li>
+  <li>13. Ar-Ra'd (The Thunder) - الرعد - 43 Ayahs</li>
+  <li>14. Ibrahim (Abraham) - إبراهيم - 52 Ayahs</li>
+  <li>15. Al-Hijr (The Rocky Tract) - الحجر - 99 Ayahs</li>
+  <li>16. An-Nahl (The Bee) - النحل - 128 Ayahs</li>
+  <li>17. Al-Isra (The Night Journey) - الإسراء - 111 Ayahs</li>
+  <li>18. Al-Kahf (The Cave) - الكهف - 110 Ayahs</li>
+  <li>19. Maryam (Mary) - مريم - 98 Ayahs</li>
+  <li>20. Taha (Ta-Ha) - طه - 135 Ayahs</li>
+  <li>21. Al-Anbya (The Prophets) - الأنبياء - 112 Ayahs</li>
+  <li>22. Al-Hajj (The Pilgrimage) - الحج - 78 Ayahs</li>
+  <li>23. Al-Mu'minun (The Believers) - المؤمنون - 118 Ayahs</li>
+  <li>24. An-Nur (The Light) - النور - 64 Ayahs</li>
+  <li>25. Al-Furqan (The Criterion) - الفرقان - 77 Ayahs</li>
+  <li>26. Ash-Shu'ara (The Poets) - الشعراء - 227 Ayahs</li>
+  <li>27. An-Naml (The Ant) - النمل - 93 Ayahs</li>
+  <li>28. Al-Qasas (The Stories) - القصص - 88 Ayahs</li>
+  <li>29. Al-'Ankabut (The Spider) - العنكبوت - 69 Ayahs</li>
+  <li>30. Ar-Rum (The Romans) - الروم - 60 Ayahs</li>
+  <li>31. Luqman (Luqman) - لقمان - 34 Ayahs</li>
+  <li>32. As-Sajdah (The Prostration) - السجدة - 30 Ayahs</li>
+  <li>33. Al-Ahzab (The Combined Forces) - الأحزاب - 73 Ayahs</li>
+  <li>34. Saba (Sheba) - سبأ - 54 Ayahs</li>
+  <li>35. Fatir (Originator) - فاطر - 45 Ayahs</li>
+  <li>36. Ya-Sin (Ya-Sin) - يس - 83 Ayahs</li>
+  <li>37. As-Saffat (Those Who Set the Ranks) - الصافات - 182 Ayahs</li>
+  <li>38. Sad (The Letter Sad) - ص - 88 Ayahs</li>
+  <li>39. Az-Zumar (The Troops) - الزمر - 75 Ayahs</li>
+  <li>40. Ghafir (The Forgiver) - غافر - 85 Ayahs</li>
+  <li>41. Fussilat (Explained in Detail) - فصلت - 54 Ayahs</li>
+  <li>42. Ash-Shuraa (The Consultation) - الشورى - 53 Ayahs</li>
+  <li>43. Az-Zukhruf (The Ornaments of Gold) - الزخرف - 89 Ayahs</li>
+  <li>44. Ad-Dukhan (The Smoke) - الدخان - 59 Ayahs</li>
+  <li>45. Al-Jathiyah (The Crouching) - الجاثية - 37 Ayahs</li>
+  <li>46. Al-Ahqaf (The Wind-Curved Sandhills) - الأحقاف - 35 Ayahs</li>
+  <li>47. Muhammad (Muhammad) - محمد - 38 Ayahs</li>
+  <li>48. Al-Fath (The Victory) - الفتح - 29 Ayahs</li>
+  <li>49. Al-Hujurat (The Rooms) - الحجرات - 18 Ayahs</li>
+  <li>50. Qaf (The Letter Qaf) - ق - 45 Ayahs</li>
+  <li>51. Adh-Dhariyat (The Winnowing Winds) - الذاريات - 60 Ayahs</li>
+  <li>52. At-Tur (The Mount) - الطور - 49 Ayahs</li>
+  <li>53. An-Najm (The Star) - النجم - 62 Ayahs</li>
+  <li>54. Al-Qamar (The Moon) - القمر - 55 Ayahs</li>
+  <li>55. Ar-Rahman (The Beneficent) - الرحمن - 78 Ayahs</li>
+  <li>56. Al-Waqi'ah (The Inevitable) - الواقعة - 96 Ayahs</li>
+  <li>57. Al-Hadid (The Iron) - الحديد - 29 Ayahs</li>
+  <li>58. Al-Mujadila (The Pleading Woman) - المجادلة - 22 Ayahs</li>
+  <li>59. Al-Hashr (The Exile) - الحشر - 24 Ayahs</li>
+  <li>60. Al-Mumtahanah (She That Is to Be Examined) - الممتحنة - 13 Ayahs</li>
+  <li>61. As-Saf (The Ranks) - الصف - 14 Ayahs</li>
+  <li>62. Al-Jumu'ah (The Congregation) - الجمعة - 11 Ayahs</li>
+  <li>63. Al-Munafiqun (The Hypocrites) - المنافقون - 11 Ayahs</li>
+  <li>64. At-Taghabun (The Mutual Disillusion) - التغابن - 18 Ayahs</li>
+  <li>65. At-Talaq (The Divorce) - الطلاق - 12 Ayahs</li>
+  <li>66. At-Tahrim (The Prohibition) - التحريم - 12 Ayahs</li>
+  <li>67. Al-Mulk (The Sovereignty) - الملك - 30 Ayahs</li>
+  <li>68. Al-Qalam (The Pen) - القلم - 52 Ayahs</li>
+  <li>69. Al-Haqqah (The Reality) - الحاقة - 52 Ayahs</li>
+  <li>70. Al-Ma'arij (The Ascending Stairways) - المعارج - 44 Ayahs</li>
+  <li>71. Nuh (Noah) - نوح - 28 Ayahs</li>
+  <li>72. Al-Jinn (The Jinn) - الجن - 28 Ayahs</li>
+  <li>73. Al-Muzzammil (The Enshrouded One) - المزمل - 20 Ayahs</li>
+  <li>74. Al-Muddaththir (The Cloaked One) - المدثر - 56 Ayahs</li>
+  <li>75. Al-Qiyamah (The Resurrection) - القيامة - 40 Ayahs</li>
+  <li>76. Al-Insan (The Man) - الإنسان - 31 Ayahs</li>
+  <li>77. Al-Mursalat (The Emissaries) - المرسلات - 50 Ayahs</li>
+  <li>78. An-Naba (The Tidings) - النبأ - 40 Ayahs</li>
+  <li>79. An-Nazi'at (Those Who Drag Forth) - النازعات - 46 Ayahs</li>
+  <li>80. 'Abasa (He Frowned) - عبس - 42 Ayahs</li>
+  <li>81. At-Takwir (The Overthrowing) - التكوير - 29 Ayahs</li>
+  <li>82. Al-Infitar (The Cleaving) - الإنفطار - 19 Ayahs</li>
+  <li>83. Al-Mutaffifin (The Defrauding) - المطففين - 36 Ayahs</li>
+  <li>84. Al-Inshiqaq (The Sundering) - الإنشقاق - 25 Ayahs</li>
+  <li>85. Al-Buruj (The Mansions of the Stars) - البروج - 22 Ayahs</li>
+  <li>86. At-Tariq (The Nightcomer) - الطارق - 17 Ayahs</li>
+  <li>87. Al-A'la (The Most High) - الأعلى - 19 Ayahs</li>
+  <li>88. Al-Ghashiyah (The Overwhelming) - الغاشية - 26 Ayahs</li>
+  <li>89. Al-Fajr (The Dawn) - الفجر - 30 Ayahs</li>
+  <li>90. Al-Balad (The City) - البلد - 20 Ayahs</li>
+  <li>91. Ash-Shams (The Sun) - الشمس - 15 Ayahs</li>
+  <li>92. Al-Layl (The Night) - الليل - 21 Ayahs</li>
+  <li>93. Ad-Duhaa (The Morning Hours) - الضحى - 11 Ayahs</li>
+  <li>94. Ash-Sharh (The Relief) - الشرح - 8 Ayahs</li>
+  <li>95. At-Tin (The Fig) - التين - 8 Ayahs</li>
+  <li>96. Al-'Alaq (The Clot) - العلق - 19 Ayahs</li>
+  <li>97. Al-Qadr (The Power) - القدر - 5 Ayahs</li>
+  <li>98. Al-Bayyinah (The Clear Proof) - البينة - 8 Ayahs</li>
+  <li>99. Az-Zalzalah (The Earthquake) - الزلزلة - 8 Ayahs</li>
+  <li>100. Al-'Adiyat (The Courser) - العاديات - 11 Ayahs</li>
+  <li>101. Al-Qari'ah (The Calamity) - القارعة - 11 Ayahs</li>
+  <li>102. At-Takathur (The Rivalry in World Increase) - التكاثر - 8 Ayahs</li>
+  <li>103. Al-'Asr (The Declining Day) - العصر - 3 Ayahs</li>
+  <li>104. Al-Humazah (The Traducer) - الهمزة - 9 Ayahs</li>
+  <li>105. Al-Fil (The Elephant) - الفيل - 5 Ayahs</li>
+  <li>106. Quraysh (Quraysh) - قريش - 4 Ayahs</li>
+  <li>107. Al-Ma'un (The Small Kindnesses) - الماعون - 7 Ayahs</li>
+  <li>108. Al-Kawthar (The Abundance) - الكوثر - 3 Ayahs</li>
+  <li>109. Al-Kafirun (The Disbelievers) - الكافرون - 6 Ayahs</li>
+  <li>110. An-Nasr (The Divine Support) - النصر - 3 Ayahs</li>
+  <li>111. Al-Masad (The Palm Fiber) - المسد - 5 Ayahs</li>
+  <li>112. Al-Ikhlas (The Sincerity) - الإخلاص - 4 Ayahs</li>
+  <li>113. Al-Falaq (The Daybreak) - الفلق - 5 Ayahs</li>
+  <li>114. An-Nas (Mankind) - الناس - 6 Ayahs</li>
+</ul>
+<h1 style="font-size: 42px; font-weight: 800; text-align: top; display: inline-block; background-image: linear-gradient(90deg, #ff6b6b, #ffd93d, #6bcb77, #4d96ff, #c77dff); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;">
+ Lets Learn The Surah Of The Quran.
+</h1>
+<style>
+  .fatiha-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .fatiha-link:hover {
+    background: #0f766e;
+  }
+  .fatiha-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="fatiha-link" href="data:text/html;charset=utf-8,%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3ESurah%20Al-Fatihah%3C%2Ftitle%3E%3Cstyle%3Ebody%7Bfont-family%3Asystem-ui%2Csans-serif%3Bbackground%3A%23f8fafc%3Bcolor%3A%230f172a%3Bmax-width%3A760px%3Bmargin%3A1rem%20auto%3Bpadding%3A0%201rem%3Bline-height%3A1.6%7D.bar%7Bdisplay%3Aflex%3Bgap%3A8px%3Bflex-wrap%3Awrap%3Bmargin-bottom%3A1rem%7Dbutton%7Bpadding%3A8px%2014px%3Bborder%3A1px%20solid%20%23cbd5e1%3Bborder-radius%3A6px%3Bbackground%3A%23fff%3Bcursor%3Apointer%3Bfont-weight%3A600%7Dbutton.on%7Bbackground%3A%230d9488%3Bcolor%3A%23fff%3Bborder-color%3A%230d9488%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e2e8f0%3Bborder-radius%3A10px%3Bpadding%3A1rem%3Bmargin-bottom%3A.8rem%7D.ar%7Bfont-size%3A1.85rem%3Btext-align%3Aright%3Bdirection%3Artl%3Bline-height%3A2.2%7D.tr%7Bmargin-top%3A.5rem%7D.tf%7Bmargin-top%3A.6rem%3Bpadding%3A.75rem%3Bbackground%3A%23f1f5f9%3Bborder-left%3A3px%20solid%20%230d9488%3Bfont-size%3A.9rem%3Bcolor%3A%23475569%7Dbody.read%20.card%7Bdisplay%3Ainline%3Bborder%3Anone%3Bbackground%3Anone%3Bpadding%3A0%7Dbody.read%20.tr%2Cbody.read%20.tf%2Cbody.read%20.num%7Bdisplay%3Anone!important%7Dbody.read%20.ar%7Bdisplay%3Ainline%7Dbody.read%20%23v%7Bdisplay%3Ablock%3Bbackground%3A%23fff%3Bpadding%3A1.5rem%3Bborder-radius%3A10px%3Bborder%3A1px%20solid%20%23e2e8f0%3Bdirection%3Artl%3Btext-align%3Ajustify%7D%3C%2Fstyle%3E%3Ch2%3E1.%20Surah%20Al-Fatihah%20(%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9)%3C%2Fh2%3E%3Cdiv%20class%3D%22bar%22%3E%3Cbutton%20onclick%3D%22document.body.classList.toggle('read')%3Bthis.classList.toggle('on')%22%3EReading%20Mode%3C%2Fbutton%3E%3Cbutton%20class%3D%22on%22%20onclick%3D%22this.classList.toggle('on')%3Bdocument.querySelectorAll('.tr').forEach(e%3D%3Ee.hidden%3D!this.classList.contains('on'))%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20class%3D%22on%22%20onclick%3D%22this.classList.toggle('on')%3Bdocument.querySelectorAll('.tf').forEach(e%3D%3Ee.hidden%3D!this.classList.contains('on'))%22%3ETafseer%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22v%22%3E%3C%2Fdiv%3E%3Cscript%3Econst%20d%3D%5B%5B%22%D8%A8%D9%90%D8%B3%D9%92%D9%85%D9%90%20%D9%B1%D9%84%D9%84%D9%91%D9%8E%D9%87%D9%90%20%D9%B1%D9%84%D8%B1%D9%91%D9%8E%D8%AD%D9%92%D9%85%D9%8E%D9%80%D9%B0%D9%86%D9%90%20%D9%B1%D9%84%D8%B1%D9%91%D9%8E%D8%AD%D9%90%D9%8A%D9%85%D9%90%22%2C%22In%20the%20name%20of%20Allah%2C%20the%20Entirely%20Merciful%2C%20the%20Especially%20Merciful.%22%2C%22Allah%20begins%20His%20Book%20with%20His%20Name%2C%20affirming%20His%20all-encompassing%20mercy%20toward%20creation%20and%20His%20special%20mercy%20toward%20believers.%22%5D%2C%5B%22%D9%B1%D9%84%D9%92%D8%AD%D9%8E%D9%85%D9%92%D8%AF%D9%8F%20%D9%84%D9%90%D9%84%D9%91%D9%8E%D9%87%D9%90%20%D8%B1%D9%8E%D8%A8%D9%91%D9%90%20%D9%B1%D9%84%D9%92%D8%B9%D9%8E%D9%80%D9%B0%D9%84%D9%8E%D9%85%D9%90%D9%8A%D9%86%D9%8E%22%2C%22%5BAll%5D%20praise%20is%20%5Bdue%5D%20to%20Allah%2C%20Lord%20of%20the%20worlds%20-%22%2C%22All%20gratitude%2C%20praise%2C%20and%20perfection%20belong%20exclusively%20to%20Allah%2C%20Creator%20and%20Sustainer%20of%20all%20that%20exists.%22%5D%2C%5B%22%D9%B1%D9%84%D8%B1%D9%91%D9%8E%D8%AD%D9%92%D9%85%D9%8E%D9%80%D9%B0%D9%86%D9%90%20%D9%B1%D9%84%D8%B1%D9%91%D9%8E%D8%AD%D9%90%D9%8A%D9%85%D9%90%22%2C%22The%20Entirely%20Merciful%2C%20the%20Especially%20Merciful%2C%22%2C%22Reiterating%20His%20vast%20mercy%20after%20His%20Lordship%20reminds%20believers%20that%20His%20authority%20is%20grounded%20in%20compassion.%22%5D%2C%5B%22%D9%85%D9%8E%D9%80%D9%B0%D9%84%D9%90%D9%83%D9%90%20%D9%8A%D9%8E%D9%88%D9%92%D9%85%D9%90%20%D9%B1%D9%84%D8%AF%D9%91%D9%90%D9%8A%D9%86%D9%90%22%2C%22Sovereign%20of%20the%20Day%20of%20Recompense.%22%2C%22On%20the%20Day%20of%20Judgment%2C%20Allah%20alone%20holds%20sovereignty%20and%20judges%20every%20soul%20with%20complete%20justice.%22%5D%2C%5B%22%D8%A5%D9%90%D9%8A%D9%91%D9%8E%D8%A7%D9%83%D9%8E%20%D9%86%D9%8E%D8%B9%D9%92%D8%A8%D9%8F%D8%AF%D9%8F%20%D9%88%D9%8E%D8%A5%D9%90%D9%8A%D9%91%D9%8E%D8%A7%D9%83%D9%8E%20%D9%86%D9%8E%D8%B3%D9%92%D8%AA%D9%8E%D8%B9%D9%90%D9%8A%D9%86%D9%8F%22%2C%22It%20is%20You%20we%20worship%20and%20You%20we%20ask%20for%20help.%22%2C%22Worship%20is%20directed%20exclusively%20to%20Allah%2C%20and%20reliance%20for%20help%20in%20all%20affairs%20is%20placed%20entirely%20upon%20Him.%22%5D%2C%5B%22%D9%B1%D9%87%D9%92%D8%AF%D9%90%D9%86%D9%8E%D8%A7%20%D9%B1%D9%84%D8%B5%D9%91%D9%90%D8%B1%D9%8E%D9%B0%D8%B7%D9%8E%20%D9%B1%D9%84%D9%92%D9%85%D9%8F%D8%B3%D9%92%D8%AA%D9%8E%D9%82%D9%90%D9%8A%D9%85%D9%8E%22%2C%22Guide%20us%20to%20the%20straight%20path%20-%22%2C%22A%20prayer%20asking%20Allah%20for%20clarity%20of%20truth%2C%20strength%20to%20follow%20it%2C%20and%20steadfastness%20upon%20it.%22%5D%2C%5B%22%D8%B5%D9%90%D8%B1%D9%8E%D9%B0%D8%B7%D9%8E%20%D9%B1%D9%84%D9%91%D9%8E%D8%B0%D9%90%D9%8A%D9%86%D9%8E%20%D8%A3%D9%8E%D9%86%D9%92%D8%B9%D9%8E%D9%85%D9%92%D8%AA%D9%8E%20%D8%B9%D9%8E%D9%84%D9%8E%D9%8A%D9%92%D9%87%D9%90%D9%85%D9%92%20%D8%BA%D9%8E%D9%8A%D9%92%D8%B1%D9%90%20%D9%B1%D9%84%D9%92%D9%85%D9%8E%D8%BA%D9%92%D8%B6%D9%8F%D9%88%D8%A8%D9%90%20%D8%B9%D9%8E%D9%84%D9%8E%D9%8A%D9%92%D9%87%D9%90%D9%85%D9%92%20%D9%88%D9%8E%D9%84%D9%8E%D8%A7%20%D9%B1%D9%84%D8%B6%D9%91%D9%8E%D8%A2%D9%84%D9%91%D9%90%D9%8A%D9%86%D9%8E%22%2C%22The%20path%20of%20those%20upon%20whom%20You%20have%20bestowed%20favor%2C%20not%20of%20those%20who%20have%20evoked%20%5BYour%5D%20anger%20or%20of%20those%20who%20are%20astray.%22%2C%22The%20way%20of%20the%20prophets%20and%20the%20righteous%2C%20distinct%20from%20those%20who%20rejected%20known%20truth%20or%20acted%20without%20knowledge.%22%5D%5D%3Bdocument.getElementById('v').innerHTML%3Dd.map((x%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Csmall%20class%3D%22num%22%3E1%3A%24%7Bi%2B1%7D%3C%2Fsmall%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Bx%5B0%5D%7D%20%E2%9D%B6%24%7Bi%2B1%7D%E2%9D%B7%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Bx%5B1%5D%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%3E%3Cb%3ETafseer%3A%3C%2Fb%3E%20%24%7Bx%5B2%5D%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%3C%2Fscript%3E" 
+target="fatiha-viewer">
+  Open Surah Fatiha (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="fatiha-frame" name="fatiha-viewer" title="Surah Fatiha Reader"></iframe>
+<style>
+  .baqarah-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .baqarah-link:hover {
+    background: #0f766e;
+  }
+  .baqarah-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="baqarah-link" href="data:text/html;charset=utf-8,%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E2.%20Surah%20Al-Baqarah%3C%2Ftitle%3E%3Cstyle%3Ebody%7Bfont-family%3Asystem-ui%2Csans-serif%3Bbackground%3A%23f8fafc%3Bcolor%3A%230f172a%3Bmax-width%3A780px%3Bmargin%3A1rem%20auto%3Bpadding%3A0%201rem%3Bline-height%3A1.6%7D.bar%7Bposition%3Asticky%3Btop%3A0%3Bbackground%3A%23f8fafc%3Bpadding%3A.6rem%200%3Bdisplay%3Aflex%3Bgap%3A8px%3Bflex-wrap%3Awrap%3Bborder-bottom%3A1px%20solid%20%23e2e8f0%3Bmargin-bottom%3A1rem%7Dbutton%7Bpadding%3A7px%2013px%3Bborder%3A1px%20solid%20%23cbd5e1%3Bborder-radius%3A6px%3Bbackground%3A%23fff%3Bcursor%3Apointer%3Bfont-weight%3A600%7Dbutton.on%7Bbackground%3A%230d9488%3Bcolor%3A%23fff%3Bborder-color%3A%230d9488%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e2e8f0%3Bborder-radius%3A10px%3Bpadding%3A1rem%3Bmargin-bottom%3A.8rem%7D.ar%7Bfont-size%3A1.85rem%3Btext-align%3Aright%3Bdirection%3Artl%3Bline-height%3A2.2%7D.tr%7Bmargin-top%3A.5rem%7D.tf%7Bmargin-top%3A.6rem%3Bpadding%3A.75rem%3Bbackground%3A%23f1f5f9%3Bborder-left%3A3px%20solid%20%230d9488%3Bfont-size%3A.9rem%3Bcolor%3A%23475569%7Dbody.read%20.card%7Bdisplay%3Ainline%3Bborder%3Anone%3Bbackground%3Anone%3Bpadding%3A0%7Dbody.read%20.tr%2Cbody.read%20.tf%2Cbody.read%20.num%7Bdisplay%3Anone!important%7Dbody.read%20.ar%7Bdisplay%3Ainline%7Dbody.read%20%23v%7Bdisplay%3Ablock%3Bbackground%3A%23fff%3Bpadding%3A1.5rem%3Bborder-radius%3A10px%3Bborder%3A1px%20solid%20%23e2e8f0%3Bdirection%3Artl%3Btext-align%3Ajustify%7D%3C%2Fstyle%3E%3Ch2%3E2.%20Surah%20Al-Baqarah%20(%D8%A7%D9%84%D8%A8%D9%82%D8%B1%D8%A9)%3C%2Fh2%3E%3Cdiv%20class%3D%22bar%22%3E%3Cbutton%20onclick%3D%22document.body.classList.toggle('read')%3Bthis.classList.toggle('on')%22%3EReading%20Mode%3C%2Fbutton%3E%3Cbutton%20class%3D%22on%22%20onclick%3D%22this.classList.toggle('on')%3Bdocument.querySelectorAll('.tr').forEach(e%3D%3Ee.hidden%3D!this.classList.contains('on'))%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22this.classList.toggle('on')%3Bdocument.querySelectorAll('.tf').forEach(e%3D%3Ee.hidden%3D!this.classList.contains('on'))%22%3ETafseer%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22v%22%3ELoading%20286%20verses...%3C%2Fdiv%3E%3Cscript%3EPromise.all(%5Bfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F2%2Feditions%2Fquran-uthmani%2Cen.sahih').then(r%3D%3Er.json())%2Cfetch('https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fspa5k%2Ftafsir_api%40main%2Ftafsir%2Fen-al-jalalayn%2F2.json').then(r%3D%3Er.ok%3Fr.json()%3A%7Bayahs%3A%5B%5D%7D)%5D).then((%5Bq%2Ct%5D)%3D%3E%7Bconst%20ar%3Dq.data%5B0%5D.ayahs%2Cen%3Dq.data%5B1%5D.ayahs%2Ctm%3D%7B%7D%3B(t.ayahs%7C%7C%5B%5D).forEach(x%3D%3Etm%5Bx.ayah%5D%3Dx.text)%3Bdocument.getElementById('v').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Csmall%20class%3D%22num%22%3E2%3A%24%7Ba.numberInSurah%7D%3C%2Fsmall%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20%EF%B4%BF%24%7Ba.numberInSurah%7D%EF%B4%BE%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Ben%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%20hidden%3E%3Cb%3ETafseer%3A%3C%2Fb%3E%20%24%7Btm%5Ba.numberInSurah%5D%7C%7C''%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D)%3C%2Fscript%3E" target="baqarah-viewer">
+  Open Surah Al-Baqarah (Reading Mode, Translation &amp; Tafseer)
+</a>
+
+<iframe class="baqarah-frame" name="baqarah-viewer" title="Surah Al-Baqarah Reader"></iframe>
+<style>
+  .imran-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .imran-link:hover {
+    background: #0f766e;
+  }
+  .imran-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="imran-link" href="data:text/html;charset=utf-8,%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E3.%20Surah%20Ali%20'Imran%3C%2Ftitle%3E%3Cstyle%3Ebody%7Bfont-family%3Asystem-ui%2Csans-serif%3Bbackground%3A%23f8fafc%3Bcolor%3A%230f172a%3Bmax-width%3A780px%3Bmargin%3A1rem%20auto%3Bpadding%3A0%201rem%3Bline-height%3A1.6%7D.bar%7Bposition%3Asticky%3Btop%3A0%3Bbackground%3A%23f8fafc%3Bpadding%3A.6rem%200%3Bdisplay%3Aflex%3Bgap%3A8px%3Bflex-wrap%3Awrap%3Bborder-bottom%3A1px%20solid%20%23e2e8f0%3Bmargin-bottom%3A1rem%7Dbutton%7Bpadding%3A7px%2013px%3Bborder%3A1px%20solid%20%23cbd5e1%3Bborder-radius%3A6px%3Bbackground%3A%23fff%3Bcursor%3Apointer%3Bfont-weight%3A600%7Dbutton.on%7Bbackground%3A%230d9488%3Bcolor%3A%23fff%3Bborder-color%3A%230d9488%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e2e8f0%3Bborder-radius%3A10px%3Bpadding%3A1rem%3Bmargin-bottom%3A.8rem%7D.ar%7Bfont-size%3A1.85rem%3Btext-align%3Aright%3Bdirection%3Artl%3Bline-height%3A2.2%7D.tr%7Bmargin-top%3A.5rem%7D.tf%7Bmargin-top%3A.6rem%3Bpadding%3A.75rem%3Bbackground%3A%23f1f5f9%3Bborder-left%3A3px%20solid%20%230d9488%3Bfont-size%3A.9rem%3Bcolor%3A%23475569%7Dbody.read%20.card%7Bdisplay%3Ainline%3Bborder%3Anone%3Bbackground%3Anone%3Bpadding%3A0%7Dbody.read%20.tr%2Cbody.read%20.tf%2Cbody.read%20.num%7Bdisplay%3Anone!important%7Dbody.read%20.ar%7Bdisplay%3Ainline%7Dbody.read%20%23v%7Bdisplay%3Ablock%3Bbackground%3A%23fff%3Bpadding%3A1.5rem%3Bborder-radius%3A10px%3Bborder%3A1px%20solid%20%23e2e8f0%3Bdirection%3Artl%3Btext-align%3Ajustify%7D%3C%2Fstyle%3E%3Ch2%3E3.%20Surah%20Ali%20'Imran%20(%D8%A2%D9%84%20%D8%B9%D9%85%D8%B1%D8%A7%D9%86)%3C%2Fh2%3E%3Cdiv%20class%3D%22bar%22%3E%3Cbutton%20onclick%3D%22document.body.classList.toggle('read')%3Bthis.classList.toggle('on')%22%3EReading%20Mode%3C%2Fbutton%3E%3Cbutton%20class%3D%22on%22%20onclick%3D%22this.classList.toggle('on')%3Bdocument.querySelectorAll('.tr').forEach(e%3D%3Ee.hidden%3D!this.classList.contains('on'))%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22this.classList.toggle('on')%3Bdocument.querySelectorAll('.tf').forEach(e%3D%3Ee.hidden%3D!this.classList.contains('on'))%22%3ETafseer%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22v%22%3ELoading%20200%20verses...%3C%2Fdiv%3E%3Cscript%3EPromise.all(%5Bfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F3%2Feditions%2Fquran-uthmani%2Cen.sahih').then(r%3D%3Er.json())%2Cfetch('https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fspa5k%2Ftafsir_api%40main%2Ftafsir%2Fen-al-jalalayn%2F3.json').then(r%3D%3Er.ok%3Fr.json()%3A%7Bayahs%3A%5B%5D%7D)%5D).then((%5Bq%2Ct%5D)%3D%3E%7Bconst%20ar%3Dq.data%5B0%5D.ayahs%2Cen%3Dq.data%5B1%5D.ayahs%2Ctm%3D%7B%7D%3B(t.ayahs%7C%7C%5B%5D).forEach(x%3D%3Etm%5Bx.ayah%5D%3Dx.text)%3Bdocument.getElementById('v').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Csmall%20class%3D%22num%22%3E3%3A%24%7Ba.numberInSurah%7D%3C%2Fsmall%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20%EF%B4%BF%24%7Ba.numberInSurah%7D%EF%B4%BE%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Ben%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%20hidden%3E%3Cb%3ETafseer%3A%3C%2Fb%3E%20%24%7Btm%5Ba.numberInSurah%5D%7C%7C''%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D)%3C%2Fscript%3E" 
+target="imran-viewer">
+  Open Surah Imran (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="imran-frame" name="imran-viewer" title="Surah Imran Reader"></iframe>
+<style>
+  .nisa-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .nisa-link:hover {
+    background: #0f766e;
+  }
+  .nisa-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="nisa-link" href="data:text/html;charset=utf-8,%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E4.%20Surah%20An-Nisa%3C%2Ftitle%3E%3Cstyle%3Ebody%7Bfont-family%3Asystem-ui%2Csans-serif%3Bbackground%3A%23f8fafc%3Bcolor%3A%230f172a%3Bmax-width%3A780px%3Bmargin%3A1rem%20auto%3Bpadding%3A0%201rem%3Bline-height%3A1.6%7D.bar%7Bposition%3Asticky%3Btop%3A0%3Bbackground%3A%23f8fafc%3Bpadding%3A.6rem%200%3Bdisplay%3Aflex%3Bgap%3A8px%3Bflex-wrap%3Awrap%3Bborder-bottom%3A1px%20solid%20%23e2e8f0%3Bmargin-bottom%3A1rem%7Dbutton%7Bpadding%3A7px%2013px%3Bborder%3A1px%20solid%20%23cbd5e1%3Bborder-radius%3A6px%3Bbackground%3A%23fff%3Bcursor%3Apointer%3Bfont-weight%3A600%7Dbutton.on%7Bbackground%3A%230d9488%3Bcolor%3A%23fff%3Bborder-color%3A%230d9488%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e2e8f0%3Bborder-radius%3A10px%3Bpadding%3A1rem%3Bmargin-bottom%3A.8rem%7D.ar%7Bfont-size%3A1.85rem%3Btext-align%3Aright%3Bdirection%3Artl%3Bline-height%3A2.2%7D.tr%7Bmargin-top%3A.5rem%7D.tf%7Bmargin-top%3A.6rem%3Bpadding%3A.75rem%3Bbackground%3A%23f1f5f9%3Bborder-left%3A3px%20solid%20%230d9488%3Bfont-size%3A.9rem%3Bcolor%3A%23475569%7Dbody.read%20.card%7Bdisplay%3Ainline%3Bborder%3Anone%3Bbackground%3Anone%3Bpadding%3A0%7Dbody.read%20.tr%2Cbody.read%20.tf%2Cbody.read%20.num%7Bdisplay%3Anone!important%7Dbody.read%20.ar%7Bdisplay%3Ainline%7Dbody.read%20%23v%7Bdisplay%3Ablock%3Bbackground%3A%23fff%3Bpadding%3A1.5rem%3Bborder-radius%3A10px%3Bborder%3A1px%20solid%20%23e2e8f0%3Bdirection%3Artl%3Btext-align%3Ajustify%7D%3C%2Fstyle%3E%3Ch2%3E4.%20Surah%20An-Nisa%20(%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1)%3C%2Fh2%3E%3Cdiv%20class%3D%22bar%22%3E%3Cbutton%20onclick%3D%22document.body.classList.toggle('read')%3Bthis.classList.toggle('on')%22%3EReading%20Mode%3C%2Fbutton%3E%3Cbutton%20class%3D%22on%22%20onclick%3D%22this.classList.toggle('on')%3Bdocument.querySelectorAll('.tr').forEach(e%3D%3Ee.hidden%3D!this.classList.contains('on'))%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22this.classList.toggle('on')%3Bdocument.querySelectorAll('.tf').forEach(e%3D%3Ee.hidden%3D!this.classList.contains('on'))%22%3ETafseer%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22v%22%3ELoading%20176%20verses...%3C%2Fdiv%3E%3Cscript%3EPromise.all(%5Bfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F4%2Feditions%2Fquran-uthmani%2Cen.sahih').then(r%3D%3Er.json())%2Cfetch('https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fspa5k%2Ftafsir_api%40main%2Ftafsir%2Fen-al-jalalayn%2F4.json').then(r%3D%3Er.ok%3Fr.json()%3A%7Bayahs%3A%5B%5D%7D)%5D).then((%5Bq%2Ct%5D)%3D%3E%7Bconst%20ar%3Dq.data%5B0%5D.ayahs%2Cen%3Dq.data%5B1%5D.ayahs%2Ctm%3D%7B%7D%3B(t.ayahs%7C%7C%5B%5D).forEach(x%3D%3Etm%5Bx.ayah%5D%3Dx.text)%3Bdocument.getElementById('v').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Csmall%20class%3D%22num%22%3E4%3A%24%7Ba.numberInSurah%7D%3C%2Fsmall%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20%EF%B4%BF%24%7Ba.numberInSurah%7D%EF%B4%BE%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Ben%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%20hidden%3E%3Cb%3ETafseer%3A%3C%2Fb%3E%20%24%7Btm%5Ba.numberInSurah%5D%7C%7C''%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D)%3C%2Fscript%3E" 
+target="nisa-viewer">
+  Open Surah Nisa (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="nisa-frame" name="nisa-viewer" title="Surah Nisa Reader"></iframe>
+<style>
+  .maidah-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .maidah-link:hover {
+    background: #0f766e;
+  }
+  .maidah-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="maidah-link" href="data:text/html;charset=utf-8,%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E5.%20Surah%20Al-Ma'idah%3C%2Ftitle%3E%3Cstyle%3Ebody%7Bfont-family%3Asystem-ui%2Csans-serif%3Bbackground%3A%23f8fafc%3Bcolor%3A%230f172a%3Bmax-width%3A780px%3Bmargin%3A1rem%20auto%3Bpadding%3A0%201rem%3Bline-height%3A1.6%7D.bar%7Bposition%3Asticky%3Btop%3A0%3Bbackground%3A%23f8fafc%3Bpadding%3A.6rem%200%3Bdisplay%3Aflex%3Bgap%3A8px%3Bflex-wrap%3Awrap%3Bborder-bottom%3A1px%20solid%20%23e2e8f0%3Bmargin-bottom%3A1rem%7Dbutton%7Bpadding%3A7px%2013px%3Bborder%3A1px%20solid%20%23cbd5e1%3Bborder-radius%3A6px%3Bbackground%3A%23fff%3Bcursor%3Apointer%3Bfont-weight%3A600%7Dbutton.on%7Bbackground%3A%230d9488%3Bcolor%3A%23fff%3Bborder-color%3A%230d9488%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e2e8f0%3Bborder-radius%3A10px%3Bpadding%3A1rem%3Bmargin-bottom%3A.8rem%7D.ar%7Bfont-size%3A1.85rem%3Btext-align%3Aright%3Bdirection%3Artl%3Bline-height%3A2.2%7D.tr%7Bmargin-top%3A.5rem%7D.tf%7Bmargin-top%3A.6rem%3Bpadding%3A.75rem%3Bbackground%3A%23f1f5f9%3Bborder-left%3A3px%20solid%20%230d9488%3Bfont-size%3A.9rem%3Bcolor%3A%23475569%7Dbody.read%20.card%7Bdisplay%3Ainline%3Bborder%3Anone%3Bbackground%3Anone%3Bpadding%3A0%7Dbody.read%20.tr%2Cbody.read%20.tf%2Cbody.read%20.num%7Bdisplay%3Anone!important%7Dbody.read%20.ar%7Bdisplay%3Ainline%7Dbody.read%20%23v%7Bdisplay%3Ablock%3Bbackground%3A%23fff%3Bpadding%3A1.5rem%3Bborder-radius%3A10px%3Bborder%3A1px%20solid%20%23e2e8f0%3Bdirection%3Artl%3Btext-align%3Ajustify%7D%3C%2Fstyle%3E%3Ch2%3E5.%20Surah%20Al-Ma'idah%20(%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D8%AF%D8%A9)%3C%2Fh2%3E%3Cdiv%20class%3D%22bar%22%3E%3Cbutton%20onclick%3D%22document.body.classList.toggle('read')%3Bthis.classList.toggle('on')%22%3EReading%20Mode%3C%2Fbutton%3E%3Cbutton%20class%3D%22on%22%20onclick%3D%22this.classList.toggle('on')%3Bdocument.querySelectorAll('.tr').forEach(e%3D%3Ee.hidden%3D!this.classList.contains('on'))%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22this.classList.toggle('on')%3Bdocument.querySelectorAll('.tf').forEach(e%3D%3Ee.hidden%3D!this.classList.contains('on'))%22%3ETafseer%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22v%22%3ELoading%20120%20verses...%3C%2Fdiv%3E%3Cscript%3EPromise.all(%5Bfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F5%2Feditions%2Fquran-uthmani%2Cen.sahih').then(r%3D%3Er.json())%2Cfetch('https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fspa5k%2Ftafsir_api%40main%2Ftafsir%2Fen-al-jalalayn%2F5.json').then(r%3D%3Er.ok%3Fr.json()%3A%7Bayahs%3A%5B%5D%7D)%5D).then((%5Bq%2Ct%5D)%3D%3E%7Bconst%20ar%3Dq.data%5B0%5D.ayahs%2Cen%3Dq.data%5B1%5D.ayahs%2Ctm%3D%7B%7D%3B(t.ayahs%7C%7C%5B%5D).forEach(x%3D%3Etm%5Bx.ayah%5D%3Dx.text)%3Bdocument.getElementById('v').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Csmall%20class%3D%22num%22%3E5%3A%24%7Ba.numberInSurah%7D%3C%2Fsmall%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20%EF%B4%BF%24%7Ba.numberInSurah%7D%EF%B4%BE%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Ben%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%20hidden%3E%3Cb%3ETafseer%3A%3C%2Fb%3E%20%24%7Btm%5Ba.numberInSurah%5D%7C%7C''%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D)%3C%2Fscript%3E" 
+target="maidah-viewer">
+  Open Surah Maidah (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="maidah-frame" name="maidah-viewer" title="Surah Maidah Reader"></iframe>
+<style>
+  .anam-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .anam-link:hover {
+    background: #0f766e;
+  }
+  .anam-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="anam-link" href="data:text/html;charset=utf-8,%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E6.%20Surah%20Al-An'am%3C%2Ftitle%3E%3Cstyle%3E*%7Bbox-sizing%3Aborder-box%7Dhtml%2Cbody%7Bmargin%3A0%3Bpadding%3A0%3Bwidth%3A100%25%3Bmin-height%3A100vh%3Boverflow-x%3Ahidden%3Bfont-family%3Asystem-ui%2Csans-serif%3Bbackground%3A%23f8fafc%3Bcolor%3A%230f172a%3Bline-height%3A1.6%7D.wrap%7Bmax-width%3A780px%3Bmargin%3A0%20auto%3Bpadding%3A.75rem%7Dbody.fs%20.wrap%7Bmax-width%3A100%25%3Bpadding%3A.75rem%201rem%7Dh2%7Bfont-size%3Aclamp(1.1rem%2C4.5vw%2C1.5rem)%3Bmargin%3A0%200%20.6rem%7D.bar%7Bposition%3Asticky%3Btop%3A0%3Bz-index%3A9%3Bbackground%3A%23f8fafc%3Bpadding%3A.5rem%200%3Bdisplay%3Aflex%3Bgap%3A6px%3Bborder-bottom%3A1px%20solid%20%23e2e8f0%3Bmargin-bottom%3A.8rem%7Dbutton%7Bflex%3A1%3Bpadding%3A8px%206px%3Bborder%3A1px%20solid%20%23cbd5e1%3Bborder-radius%3A6px%3Bbackground%3A%23fff%3Bcursor%3Apointer%3Bfont-weight%3A600%3Bfont-size%3A.8rem%3Bwhite-space%3Anowrap%7Dbutton.on%7Bbackground%3A%230d9488%3Bcolor%3A%23fff%3Bborder-color%3A%230d9488%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e2e8f0%3Bborder-radius%3A10px%3Bpadding%3A.85rem%3Bmargin-bottom%3A.75rem%3Boverflow-wrap%3Aanywhere%7D.ar%7Bfont-size%3Aclamp(1.4rem%2C6vw%2C1.85rem)%3Btext-align%3Aright%3Bdirection%3Artl%3Bline-height%3A2.1%7D.tr%7Bmargin-top%3A.45rem%3Bfont-size%3A.95rem%7D.tf%7Bmargin-top%3A.55rem%3Bpadding%3A.65rem%3Bbackground%3A%23f1f5f9%3Bborder-left%3A3px%20solid%20%230d9488%3Bfont-size%3A.86rem%3Bcolor%3A%23475569%7Dbody.read%20.card%7Bdisplay%3Ainline%3Bborder%3Anone%3Bbackground%3Anone%3Bpadding%3A0%7Dbody.read%20.tr%2Cbody.read%20.tf%2Cbody.read%20.num%7Bdisplay%3Anone!important%7Dbody.read%20.ar%7Bdisplay%3Ainline%7Dbody.read%20%23v%7Bdisplay%3Ablock%3Bbackground%3A%23fff%3Bpadding%3A1rem%3Bborder-radius%3A10px%3Bborder%3A1px%20solid%20%23e2e8f0%3Bdirection%3Artl%3Btext-align%3Ajustify%7D%3C%2Fstyle%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch2%3E6.%20Surah%20Al-An'am%20(%D8%A7%D9%84%D8%A3%D9%86%D8%B9%D8%A7%D9%85)%3C%2Fh2%3E%3Cdiv%20class%3D%22bar%22%3E%3Cbutton%20onclick%3D%22document.body.classList.toggle('read')%3Bthis.classList.toggle('on')%22%3EReading%3C%2Fbutton%3E%3Cbutton%20class%3D%22on%22%20onclick%3D%22this.classList.toggle('on')%3Bdocument.querySelectorAll('.tr').forEach(e%3D%3Ee.hidden%3D!this.classList.contains('on'))%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22this.classList.toggle('on')%3Bdocument.querySelectorAll('.tf').forEach(e%3D%3Ee.hidden%3D!this.classList.contains('on'))%22%3ETafseer%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22document.body.classList.toggle('fs')%3Bthis.classList.toggle('on')%3Bif(!document.fullscreenElement)%7Bdocument.documentElement.requestFullscreen%3F.().catch(()%3D%3E%7B%7D)%7Delse%7Bdocument.exitFullscreen%3F.()%7D%22%3EFull%20Screen%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22v%22%3ELoading%20165%20verses...%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3EPromise.all(%5Bfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F6%2Feditions%2Fquran-uthmani%2Cen.sahih').then(r%3D%3Er.json())%2Cfetch('https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fspa5k%2Ftafsir_api%40main%2Ftafsir%2Fen-al-jalalayn%2F6.json').then(r%3D%3Er.ok%3Fr.json()%3A%7Bayahs%3A%5B%5D%7D)%5D).then((%5Bq%2Ct%5D)%3D%3E%7Bconst%20ar%3Dq.data%5B0%5D.ayahs%2Cen%3Dq.data%5B1%5D.ayahs%2Ctm%3D%7B%7D%3B(t.ayahs%7C%7C%5B%5D).forEach(x%3D%3Etm%5Bx.ayah%5D%3Dx.text)%3Bdocument.getElementById('v').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Csmall%20class%3D%22num%22%3E6%3A%24%7Ba.numberInSurah%7D%3C%2Fsmall%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20%EF%B4%BF%24%7Ba.numberInSurah%7D%EF%B4%BE%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Ben%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%20hidden%3E%3Cb%3ETafseer%3A%3C%2Fb%3E%20%24%7Btm%5Ba.numberInSurah%5D%7C%7C''%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D).catch(()%3D%3Edocument.getElementById('v').textContent%3D'Failed%20to%20load.%20Check%20internet%20connection.')%3C%2Fscript%3E" 
+target="anam-viewer">
+  Open Surah An'am (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="anam-frame" name="anam-viewer" title="Surah An'am Reader"></iframe>
+<style>
+  .araf-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .araf-link:hover {
+    background: #0f766e;
+  }
+  .araf-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="araf-link" href="data:text/html;charset=utf-8,%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E7.%20Surah%20Al-A'raf%3C%2Ftitle%3E%3Cstyle%3E*%7Bbox-sizing%3Aborder-box%7Dhtml%2Cbody%7Bmargin%3A0%3Bpadding%3A0%3Bwidth%3A100%25%3Bmin-height%3A100vh%3Boverflow-x%3Ahidden%3Bfont-family%3Asystem-ui%2Csans-serif%3Bbackground%3A%23f8fafc%3Bcolor%3A%230f172a%3Bline-height%3A1.6%7D.wrap%7Bmax-width%3A780px%3Bmargin%3A0%20auto%3Bpadding%3A.75rem%7Dbody.fs%20.wrap%7Bmax-width%3A100%25%3Bpadding%3A.75rem%201rem%7Dh2%7Bfont-size%3Aclamp(1.1rem%2C4.5vw%2C1.5rem)%3Bmargin%3A0%200%20.6rem%7D.bar%7Bposition%3Asticky%3Btop%3A0%3Bz-index%3A9%3Bbackground%3A%23f8fafc%3Bpadding%3A.5rem%200%3Bdisplay%3Aflex%3Bgap%3A6px%3Bborder-bottom%3A1px%20solid%20%23e2e8f0%3Bmargin-bottom%3A.8rem%7Dbutton%7Bflex%3A1%3Bpadding%3A8px%206px%3Bborder%3A1px%20solid%20%23cbd5e1%3Bborder-radius%3A6px%3Bbackground%3A%23fff%3Bcursor%3Apointer%3Bfont-weight%3A600%3Bfont-size%3A.8rem%3Bwhite-space%3Anowrap%7Dbutton.on%7Bbackground%3A%230d9488%3Bcolor%3A%23fff%3Bborder-color%3A%230d9488%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e2e8f0%3Bborder-radius%3A10px%3Bpadding%3A.85rem%3Bmargin-bottom%3A.75rem%3Boverflow-wrap%3Aanywhere%7D.ar%7Bfont-size%3Aclamp(1.4rem%2C6vw%2C1.85rem)%3Btext-align%3Aright%3Bdirection%3Artl%3Bline-height%3A2.1%7D.tr%7Bmargin-top%3A.45rem%3Bfont-size%3A.95rem%7D.tf%7Bmargin-top%3A.55rem%3Bpadding%3A.65rem%3Bbackground%3A%23f1f5f9%3Bborder-left%3A3px%20solid%20%230d9488%3Bfont-size%3A.86rem%3Bcolor%3A%23475569%7Dbody.read%20.card%7Bdisplay%3Ainline%3Bborder%3Anone%3Bbackground%3Anone%3Bpadding%3A0%7Dbody.read%20.tr%2Cbody.read%20.tf%2Cbody.read%20.num%7Bdisplay%3Anone!important%7Dbody.read%20.ar%7Bdisplay%3Ainline%7Dbody.read%20%23v%7Bdisplay%3Ablock%3Bbackground%3A%23fff%3Bpadding%3A1rem%3Bborder-radius%3A10px%3Bborder%3A1px%20solid%20%23e2e8f0%3Bdirection%3Artl%3Btext-align%3Ajustify%7D%3C%2Fstyle%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch2%3E7.%20Surah%20Al-A'raf%20(%D8%A7%D9%84%D8%A3%D8%B9%D8%B1%D8%A7%D9%81)%3C%2Fh2%3E%3Cdiv%20class%3D%22bar%22%3E%3Cbutton%20onclick%3D%22document.body.classList.toggle('read')%3Bthis.classList.toggle('on')%22%3EReading%3C%2Fbutton%3E%3Cbutton%20class%3D%22on%22%20onclick%3D%22this.classList.toggle('on')%3Bdocument.querySelectorAll('.tr').forEach(e%3D%3Ee.hidden%3D!this.classList.contains('on'))%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22this.classList.toggle('on')%3Bdocument.querySelectorAll('.tf').forEach(e%3D%3Ee.hidden%3D!this.classList.contains('on'))%22%3ETafseer%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22document.body.classList.toggle('fs')%3Bthis.classList.toggle('on')%3Bif(!document.fullscreenElement)%7Bdocument.documentElement.requestFullscreen%3F.().catch(()%3D%3E%7B%7D)%7Delse%7Bdocument.exitFullscreen%3F.()%7D%22%3EFull%20Screen%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22v%22%3ELoading%20206%20verses...%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3EPromise.all(%5Bfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F7%2Feditions%2Fquran-uthmani%2Cen.sahih').then(r%3D%3Er.json())%2Cfetch('https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fspa5k%2Ftafsir_api%40main%2Ftafsir%2Fen-al-jalalayn%2F7.json').then(r%3D%3Er.ok%3Fr.json()%3A%7Bayahs%3A%5B%5D%7D)%5D).then((%5Bq%2Ct%5D)%3D%3E%7Bconst%20ar%3Dq.data%5B0%5D.ayahs%2Cen%3Dq.data%5B1%5D.ayahs%2Ctm%3D%7B%7D%3B(t.ayahs%7C%7C%5B%5D).forEach(x%3D%3Etm%5Bx.ayah%5D%3Dx.text)%3Bdocument.getElementById('v').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Csmall%20class%3D%22num%22%3E7%3A%24%7Ba.numberInSurah%7D%3C%2Fsmall%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20%EF%B4%BF%24%7Ba.numberInSurah%7D%EF%B4%BE%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Ben%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%20hidden%3E%3Cb%3ETafseer%3A%3C%2Fb%3E%20%24%7Btm%5Ba.numberInSurah%5D%7C%7C''%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D).catch(()%3D%3Edocument.getElementById('v').textContent%3D'Failed%20to%20load.%20Check%20internet%20connection.')%3C%2Fscript%3E" 
+target="araf-viewer">
+  Open Surah A'raf (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="araf-frame" name="araf-viewer" title="Surah A'raf Reader"></iframe>
+<style>
+  .anfal-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .anfal-link:hover {
+    background: #0f766e;
+  }
+  .anfal-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="anfal-link" href="data:text/html;charset=utf-8,%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E8.%20Surah%20Al-Anfal%3C%2Ftitle%3E%3Cstyle%3E*%7Bbox-sizing%3Aborder-box%7Dhtml%2Cbody%7Bmargin%3A0%3Bpadding%3A0%3Bwidth%3A100%25%3Bmin-height%3A100vh%3Boverflow-x%3Ahidden%3Bfont-family%3Asystem-ui%2Csans-serif%3Bbackground%3A%23f8fafc%3Bcolor%3A%230f172a%3Bline-height%3A1.6%7D.wrap%7Bmax-width%3A780px%3Bmargin%3A0%20auto%3Bpadding%3A.75rem%7Dbody.fs%20.wrap%7Bmax-width%3A100%25%3Bpadding%3A.75rem%201rem%7Dh2%7Bfont-size%3Aclamp(1.1rem%2C4.5vw%2C1.5rem)%3Bmargin%3A0%200%20.6rem%7D.bar%7Bposition%3Asticky%3Btop%3A0%3Bz-index%3A9%3Bbackground%3A%23f8fafc%3Bpadding%3A.5rem%200%3Bdisplay%3Aflex%3Bgap%3A6px%3Bborder-bottom%3A1px%20solid%20%23e2e8f0%3Bmargin-bottom%3A.8rem%7Dbutton%7Bflex%3A1%3Bpadding%3A8px%206px%3Bborder%3A1px%20solid%20%23cbd5e1%3Bborder-radius%3A6px%3Bbackground%3A%23fff%3Bcursor%3Apointer%3Bfont-weight%3A600%3Bfont-size%3A.8rem%3Bwhite-space%3Anowrap%7Dbutton.on%7Bbackground%3A%230d9488%3Bcolor%3A%23fff%3Bborder-color%3A%230d9488%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e2e8f0%3Bborder-radius%3A10px%3Bpadding%3A.85rem%3Bmargin-bottom%3A.75rem%3Boverflow-wrap%3Aanywhere%7D.ar%7Bfont-size%3Aclamp(1.4rem%2C6vw%2C1.85rem)%3Btext-align%3Aright%3Bdirection%3Artl%3Bline-height%3A2.1%7D.tr%7Bmargin-top%3A.45rem%3Bfont-size%3A.95rem%7D.tf%7Bmargin-top%3A.55rem%3Bpadding%3A.65rem%3Bbackground%3A%23f1f5f9%3Bborder-left%3A3px%20solid%20%230d9488%3Bfont-size%3A.86rem%3Bcolor%3A%23475569%7Dbody.read%20.card%7Bdisplay%3Ainline%3Bborder%3Anone%3Bbackground%3Anone%3Bpadding%3A0%7Dbody.read%20.tr%2Cbody.read%20.tf%2Cbody.read%20.num%7Bdisplay%3Anone!important%7Dbody.read%20.ar%7Bdisplay%3Ainline%7Dbody.read%20%23v%7Bdisplay%3Ablock%3Bbackground%3A%23fff%3Bpadding%3A1rem%3Bborder-radius%3A10px%3Bborder%3A1px%20solid%20%23e2e8f0%3Bdirection%3Artl%3Btext-align%3Ajustify%7D%3C%2Fstyle%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch2%3E8.%20Surah%20Al-Anfal%20(%D8%A7%D9%84%D8%A3%D9%86%D9%81%D8%A7%D9%84)%3C%2Fh2%3E%3Cdiv%20class%3D%22bar%22%3E%3Cbutton%20onclick%3D%22document.body.classList.toggle('read')%3Bthis.classList.toggle('on')%22%3EReading%3C%2Fbutton%3E%3Cbutton%20class%3D%22on%22%20onclick%3D%22this.classList.toggle('on')%3Bdocument.querySelectorAll('.tr').forEach(e%3D%3Ee.hidden%3D!this.classList.contains('on'))%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22this.classList.toggle('on')%3Bdocument.querySelectorAll('.tf').forEach(e%3D%3Ee.hidden%3D!this.classList.contains('on'))%22%3ETafseer%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22document.body.classList.toggle('fs')%3Bthis.classList.toggle('on')%3Bif(!document.fullscreenElement)%7Bdocument.documentElement.requestFullscreen%3F.().catch(()%3D%3E%7B%7D)%7Delse%7Bdocument.exitFullscreen%3F.()%7D%22%3EFull%20Screen%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22v%22%3ELoading%2075%20verses...%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3EPromise.all(%5Bfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F8%2Feditions%2Fquran-uthmani%2Cen.sahih').then(r%3D%3Er.json())%2Cfetch('https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fspa5k%2Ftafsir_api%40main%2Ftafsir%2Fen-al-jalalayn%2F8.json').then(r%3D%3Er.ok%3Fr.json()%3A%7Bayahs%3A%5B%5D%7D)%5D).then((%5Bq%2Ct%5D)%3D%3E%7Bconst%20ar%3Dq.data%5B0%5D.ayahs%2Cen%3Dq.data%5B1%5D.ayahs%2Ctm%3D%7B%7D%3B(t.ayahs%7C%7C%5B%5D).forEach(x%3D%3Etm%5Bx.ayah%5D%3Dx.text)%3Bdocument.getElementById('v').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Csmall%20class%3D%22num%22%3E8%3A%24%7Ba.numberInSurah%7D%3C%2Fsmall%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20%EF%B4%BF%24%7Ba.numberInSurah%7D%EF%B4%BE%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Ben%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%20hidden%3E%3Cb%3ETafseer%3A%3C%2Fb%3E%20%24%7Btm%5Ba.numberInSurah%5D%7C%7C''%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D).catch(()%3D%3Edocument.getElementById('v').textContent%3D'Failed%20to%20load.%20Check%20internet%20connection.')%3C%2Fscript%3E" 
+target="anfal-viewer">
+  Open Surah Anfal (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="anfal-frame" name="anfal-viewer" title="Surah Anfal Reader"></iframe>
+<style>
+  .tawbah-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .tawbah-link:hover {
+    background: #0f766e;
+  }
+  .tawbah-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="tawbah-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E9.%20Surah%20At-Tawbah%3C%2Ftitle%3E%3Cstyle%3Ebody%7Bfont-family%3Asans-serif%3Bbackground%3A%23f4f6f8%3Bmargin%3A0%3Bcolor%3A%231e293b%7D.wrap%7Bmax-width%3A900px%3Bmargin%3A20px%20auto%3Bpadding%3A0%2016px%7Dh1%7Bfont-size%3A24px%3Bmargin%3A16px%200%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A10px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23cbd5e1%3Bpadding%3A10px%3Bborder-radius%3A8px%3Bfont-weight%3A700%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.act%7Bbackground%3A%230d9488%3Bcolor%3A%23fff%3Bborder-color%3A%230d9488%7D.card%7Bbackground%3A%23fff%3Bborder-radius%3A12px%3Bpadding%3A20px%3Bmargin-bottom%3A14px%3Bbox-shadow%3A0%201px%203px%20rgba(0%2C0%2C0%2C.08)%7D.num%7Bcolor%3A%2364748b%3Bfont-size%3A13px%3Bmargin-bottom%3A10px%7D.ar%7Bfont-size%3A28px%3Bline-height%3A2%3Btext-align%3Aright%3Bdirection%3Artl%3Bfont-family%3Aserif%3Bmargin-bottom%3A12px%7D.tr%7Bfont-size%3A15px%3Bline-height%3A1.6%3Bcolor%3A%23334155%7D.tf%7Bfont-size%3A14px%3Bline-height%3A1.6%3Bcolor%3A%23475569%3Bbackground%3A%23f8fafc%3Bpadding%3A12px%3Bborder-radius%3A8px%3Bmargin-top%3A10px%3Bborder-left%3A3px%20solid%20%230d9488%7D.hide%7Bdisplay%3Anone%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E9.%20Surah%20At-Tawbah%20(%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cdiv%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fdiv%3E%3Cdiv%20class%3D%22tab%20act%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fdiv%3E%3Cdiv%20class%3D%22tab%22%20onclick%3D%22setMode('taf'%2Cthis)%22%3ETafseer%3C%2Fdiv%3E%3Cdiv%20class%3D%22tab%22%20onclick%3D%22document.documentElement.requestFullscreen()%22%3EFull%20Screen%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3ELoading%20Surah%20At-Tawbah...%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3EPromise.all(%5Bfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F9%2Fquran-uthmani').then(r%3D%3Er.json())%2Cfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F9%2Fen.sahih').then(r%3D%3Er.json())%2Cfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F9%2Fen.jalalayn').then(r%3D%3Er.json())%5D).then((%5Ba%2Ct%2Cf%5D)%3D%3E%7Bdocument.getElementById('list').innerHTML%3Da.data.ayahs.map((v%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22num%22%3E9%3A%24%7Bv.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Bv.text%7D%20(%24%7Bv.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Bt.data.ayahs%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%20hide%22%3E%3Cb%3ETafseer%3A%3C%2Fb%3E%20%24%7Bf.data.ayahs%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D)%3Bfunction%20setMode(x%2Cel)%7Bdocument.querySelectorAll('.tab').forEach(b%3D%3Eb.classList.remove('act'))%3Bel.classList.add('act')%3Bdocument.querySelectorAll('.tr').forEach(e%3D%3Ee.classList.toggle('hide'%2Cx%3D%3D%3D'read'))%3Bdocument.querySelectorAll('.tf').forEach(e%3D%3Ee.classList.toggle('hide'%2Cx!%3D%3D'taf'))%7D%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E" 
+target="tawbah-viewer">
+  Open Surah Tawbah (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="tawbah-frame" name="tawbah-viewer" title="Surah Tawbah Reader"></iframe>
+<style>
+  .yunus-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .yunus-link:hover {
+    background: #0f766e;
+  }
+  .yunus-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="yunus-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E10.%20Surah%20Yunus%3C%2Ftitle%3E%3Cstyle%3Ebody%7Bfont-family%3Asans-serif%3Bbackground%3A%23f4f6f8%3Bmargin%3A0%3Bcolor%3A%231e293b%7D.wrap%7Bmax-width%3A900px%3Bmargin%3A20px%20auto%3Bpadding%3A0%2016px%7Dh1%7Bfont-size%3A24px%3Bmargin%3A16px%200%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A10px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23cbd5e1%3Bpadding%3A10px%3Bborder-radius%3A8px%3Bfont-weight%3A700%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.act%7Bbackground%3A%230d9488%3Bcolor%3A%23fff%3Bborder-color%3A%230d9488%7D.card%7Bbackground%3A%23fff%3Bborder-radius%3A12px%3Bpadding%3A20px%3Bmargin-bottom%3A14px%3Bbox-shadow%3A0%201px%203px%20rgba(0%2C0%2C0%2C.08)%7D.num%7Bcolor%3A%2364748b%3Bfont-size%3A13px%3Bmargin-bottom%3A10px%7D.ar%7Bfont-size%3A28px%3Bline-height%3A2%3Btext-align%3Aright%3Bdirection%3Artl%3Bfont-family%3Aserif%3Bmargin-bottom%3A12px%7D.tr%7Bfont-size%3A15px%3Bline-height%3A1.6%3Bcolor%3A%23334155%7D.tf%7Bfont-size%3A14px%3Bline-height%3A1.6%3Bcolor%3A%23475569%3Bbackground%3A%23f8fafc%3Bpadding%3A12px%3Bborder-radius%3A8px%3Bmargin-top%3A10px%3Bborder-left%3A3px%20solid%20%230d9488%7D.hide%7Bdisplay%3Anone%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E10.%20Surah%20Yunus%20(%D9%8A%D9%88%D9%86%D8%B3)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cdiv%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fdiv%3E%3Cdiv%20class%3D%22tab%20act%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fdiv%3E%3Cdiv%20class%3D%22tab%22%20onclick%3D%22setMode('taf'%2Cthis)%22%3ETafseer%3C%2Fdiv%3E%3Cdiv%20class%3D%22tab%22%20onclick%3D%22document.documentElement.requestFullscreen()%22%3EFull%20Screen%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3ELoading%20Surah%20Yunus...%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3EPromise.all(%5Bfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F10%2Fquran-uthmani').then(r%3D%3Er.json())%2Cfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F10%2Fen.sahih').then(r%3D%3Er.json())%2Cfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F10%2Fen.jalalayn').then(r%3D%3Er.json())%5D).then((%5Ba%2Ct%2Cf%5D)%3D%3E%7Bdocument.getElementById('list').innerHTML%3Da.data.ayahs.map((v%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22num%22%3E10%3A%24%7Bv.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Bv.text%7D%20(%24%7Bv.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Bt.data.ayahs%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%20hide%22%3E%3Cb%3ETafseer%3A%3C%2Fb%3E%20%24%7Bf.data.ayahs%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D)%3Bfunction%20setMode(x%2Cel)%7Bdocument.querySelectorAll('.tab').forEach(b%3D%3Eb.classList.remove('act'))%3Bel.classList.add('act')%3Bdocument.querySelectorAll('.tr').forEach(e%3D%3Ee.classList.toggle('hide'%2Cx%3D%3D%3D'read'))%3Bdocument.querySelectorAll('.tf').forEach(e%3D%3Ee.classList.toggle('hide'%2Cx!%3D%3D'taf'))%7D%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E" 
+target="yunus-viewer">
+  Open Surah Yunus (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="yunus-frame" name="yunus-viewer" title="Surah Yunus Reader"></iframe>
+<style>
+  .hud-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .hud-link:hover {
+    background: #0f766e;
+  }
+  .hud-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="hud-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E11.%20Surah%20Hud%3C%2Ftitle%3E%3Cstyle%3Ebody%7Bfont-family%3Asans-serif%3Bbackground%3A%23f4f6f8%3Bmargin%3A0%3Bcolor%3A%231e293b%7D.wrap%7Bmax-width%3A900px%3Bmargin%3A20px%20auto%3Bpadding%3A0%2016px%7Dh1%7Bfont-size%3A24px%3Bmargin%3A16px%200%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A10px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23cbd5e1%3Bpadding%3A10px%3Bborder-radius%3A8px%3Bfont-weight%3A700%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.act%7Bbackground%3A%230d9488%3Bcolor%3A%23fff%3Bborder-color%3A%230d9488%7D.card%7Bbackground%3A%23fff%3Bborder-radius%3A12px%3Bpadding%3A20px%3Bmargin-bottom%3A14px%3Bbox-shadow%3A0%201px%203px%20rgba(0%2C0%2C0%2C.08)%7D.num%7Bcolor%3A%2364748b%3Bfont-size%3A13px%3Bmargin-bottom%3A10px%7D.ar%7Bfont-size%3A28px%3Bline-height%3A2%3Btext-align%3Aright%3Bdirection%3Artl%3Bfont-family%3Aserif%3Bmargin-bottom%3A12px%7D.tr%7Bfont-size%3A15px%3Bline-height%3A1.6%3Bcolor%3A%23334155%7D.tf%7Bfont-size%3A14px%3Bline-height%3A1.6%3Bcolor%3A%23475569%3Bbackground%3A%23f8fafc%3Bpadding%3A12px%3Bborder-radius%3A8px%3Bmargin-top%3A10px%3Bborder-left%3A3px%20solid%20%230d9488%7D.hide%7Bdisplay%3Anone%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E11.%20Surah%20Hud%20(%D9%87%D9%88%D8%AF)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cdiv%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fdiv%3E%3Cdiv%20class%3D%22tab%20act%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fdiv%3E%3Cdiv%20class%3D%22tab%22%20onclick%3D%22setMode('taf'%2Cthis)%22%3ETafseer%3C%2Fdiv%3E%3Cdiv%20class%3D%22tab%22%20onclick%3D%22document.documentElement.requestFullscreen()%22%3EFull%20Screen%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3ELoading%20Surah%20Hud...%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3EPromise.all(%5Bfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F11%2Fquran-uthmani').then(r%3D%3Er.json())%2Cfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F11%2Fen.sahih').then(r%3D%3Er.json())%2Cfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F11%2Fen.jalalayn').then(r%3D%3Er.json())%5D).then((%5Ba%2Ct%2Cf%5D)%3D%3E%7Bdocument.getElementById('list').innerHTML%3Da.data.ayahs.map((v%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22num%22%3E11%3A%24%7Bv.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Bv.text%7D%20(%24%7Bv.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Bt.data.ayahs%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%20hide%22%3E%3Cb%3ETafseer%3A%3C%2Fb%3E%20%24%7Bf.data.ayahs%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D)%3Bfunction%20setMode(x%2Cel)%7Bdocument.querySelectorAll('.tab').forEach(b%3D%3Eb.classList.remove('act'))%3Bel.classList.add('act')%3Bdocument.querySelectorAll('.tr').forEach(e%3D%3Ee.classList.toggle('hide'%2Cx%3D%3D%3D'read'))%3Bdocument.querySelectorAll('.tf').forEach(e%3D%3Ee.classList.toggle('hide'%2Cx!%3D%3D'taf'))%7D%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E"  
+target="hud-viewer">
+  Open Surah Hud (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="hud-frame" name="hud-viewer" title="Surah Hud Reader"></iframe>
+<style>
+  .yusuf-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .yusuf-link:hover {
+    background: #0f766e;
+  }
+  .yusuf-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="yusuf-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E12.%20Surah%20Yusuf%3C%2Ftitle%3E%3Cstyle%3Ebody%7Bfont-family%3Asans-serif%3Bbackground%3A%23f4f6f8%3Bmargin%3A0%3Bcolor%3A%231e293b%7D.wrap%7Bmax-width%3A900px%3Bmargin%3A20px%20auto%3Bpadding%3A0%2016px%7Dh1%7Bfont-size%3A24px%3Bmargin%3A16px%200%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A10px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23cbd5e1%3Bpadding%3A10px%3Bborder-radius%3A8px%3Bfont-weight%3A700%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.act%7Bbackground%3A%230d9488%3Bcolor%3A%23fff%3Bborder-color%3A%230d9488%7D.card%7Bbackground%3A%23fff%3Bborder-radius%3A12px%3Bpadding%3A20px%3Bmargin-bottom%3A14px%3Bbox-shadow%3A0%201px%203px%20rgba(0%2C0%2C0%2C.08)%7D.num%7Bcolor%3A%2364748b%3Bfont-size%3A13px%3Bmargin-bottom%3A10px%7D.ar%7Bfont-size%3A28px%3Bline-height%3A2%3Btext-align%3Aright%3Bdirection%3Artl%3Bfont-family%3Aserif%3Bmargin-bottom%3A12px%7D.tr%7Bfont-size%3A15px%3Bline-height%3A1.6%3Bcolor%3A%23334155%7D.tf%7Bfont-size%3A14px%3Bline-height%3A1.6%3Bcolor%3A%23475569%3Bbackground%3A%23f8fafc%3Bpadding%3A12px%3Bborder-radius%3A8px%3Bmargin-top%3A10px%3Bborder-left%3A3px%20solid%20%230d9488%7D.hide%7Bdisplay%3Anone%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E12.%20Surah%20Yusuf%20(%D9%8A%D9%88%D8%B3%D9%81)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cdiv%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fdiv%3E%3Cdiv%20class%3D%22tab%20act%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fdiv%3E%3Cdiv%20class%3D%22tab%22%20onclick%3D%22setMode('taf'%2Cthis)%22%3ETafseer%3C%2Fdiv%3E%3Cdiv%20class%3D%22tab%22%20onclick%3D%22document.documentElement.requestFullscreen()%22%3EFull%20Screen%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3ELoading%20Surah%20Yusuf...%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3EPromise.all(%5Bfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F12%2Fquran-uthmani').then(r%3D%3Er.json())%2Cfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F12%2Fen.sahih').then(r%3D%3Er.json())%2Cfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F12%2Fen.jalalayn').then(r%3D%3Er.json())%5D).then((%5Ba%2Ct%2Cf%5D)%3D%3E%7Bdocument.getElementById('list').innerHTML%3Da.data.ayahs.map((v%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22num%22%3E12%3A%24%7Bv.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Bv.text%7D%20(%24%7Bv.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Bt.data.ayahs%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%20hide%22%3E%3Cb%3ETafseer%3A%3C%2Fb%3E%20%24%7Bf.data.ayahs%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D)%3Bfunction%20setMode(x%2Cel)%7Bdocument.querySelectorAll('.tab').forEach(b%3D%3Eb.classList.remove('act'))%3Bel.classList.add('act')%3Bdocument.querySelectorAll('.tr').forEach(e%3D%3Ee.classList.toggle('hide'%2Cx%3D%3D%3D'read'))%3Bdocument.querySelectorAll('.tf').forEach(e%3D%3Ee.classList.toggle('hide'%2Cx!%3D%3D'taf'))%7D%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E"  
+target="yusuf-viewer">
+  Open Surah Yusuf (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="yusuf-frame" name="yusuf-viewer" title="Surah Yusuf Reader"></iframe>
+<style>
+  .arrad-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .arrad-link:hover {
+    background: #0f766e;
+  }
+  .arrad-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="arrad-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E13.%20Surah%20Ar-Ra'd%20(%D8%A7%D9%84%D8%B1%D8%B9%D8%AF)%3C%2Ftitle%3E%3Cstyle%3E*%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dbody%7Bfont-family%3A-apple-system%2CBlinkMacSystemFont%2C%22Segoe%20UI%22%2CRoboto%2Csans-serif%3Bbackground%3A%23f3f4f6%3Bcolor%3A%23111827%3Bpadding%3A20px%2028px%7D.wrap%7Bmax-width%3A1100px%3Bmargin%3A0%20auto%7Dh1%7Bfont-size%3A22px%3Bfont-weight%3A700%3Bmargin-bottom%3A16px%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A12px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23d1d5db%3Bborder-radius%3A8px%3Bpadding%3A11px%2016px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcolor%3A%231f2937%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.active%7Bbackground%3A%230f766e%3Bborder-color%3A%230f766e%3Bcolor%3A%23fff%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e5e7eb%3Bborder-radius%3A10px%3Bpadding%3A18px%2024px%3Bmargin-bottom%3A16px%3Bbox-shadow%3A0%201px%202px%20rgba(0%2C0%2C0%2C.04)%7D.ref%7Bfont-size%3A13px%3Bcolor%3A%236b7280%3Bmargin-bottom%3A12px%7D.ar%7Bdirection%3Artl%3Btext-align%3Aright%3Bfont-size%3A26px%3Bline-height%3A2%3Bcolor%3A%23111827%3Bmargin-bottom%3A14px%7D.tr%7Bfont-size%3A15px%3Bcolor%3A%23374151%3Bline-height%3A1.6%7D.tf%7Bdisplay%3Anone%3Bmargin-top%3A10px%3Bpadding-top%3A10px%3Bborder-top%3A1px%20dashed%20%23e5e7eb%3Bfont-size%3A13px%3Bcolor%3A%234b5563%7Dbody.mode-read%20.tr%2Cbody.mode-read%20.tf%7Bdisplay%3Anone%7Dbody.mode-tafseer%20.tf%7Bdisplay%3Ablock%7D.status%7Btext-align%3Acenter%3Bpadding%3A30px%3Bcolor%3A%236b7280%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E13.%20Surah%20Ar-Ra'd%20(%D8%A7%D9%84%D8%B1%D8%B9%D8%AF)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%20active%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('tafseer'%2Cthis)%22%3ETafseer%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22toggleFS()%22%3EFull%20Screen%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3E%3Cdiv%20class%3D%22status%22%3ELoading%20all%2043%20ayahs...%3C%2Fdiv%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20setMode(m%2Cel)%7Bdocument.body.className%3Dm%3D%3D%3D'read'%3F'mode-read'%3Am%3D%3D%3D'tafseer'%3F'mode-tafseer'%3A''%3Bdocument.querySelectorAll('.tab').forEach((b%2Ci)%3D%3E%7Bif(i%3C3)b.classList.remove('active')%7D)%3Bel.classList.add('active')%7Dfunction%20toggleFS()%7Bif(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()%3D%3E%7B%7D)%3Belse%20document.exitFullscreen()%7Dfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F13%2Feditions%2Fquran-uthmani%2Cen.sahih%2Cen.maududi').then(r%3D%3Er.json()).then(d%3D%3E%7Bconst%20ar%3Dd.data%5B0%5D.ayahs%2Ctr%3Dd.data%5B1%5D.ayahs%2Ctf%3Dd.data%5B2%5D.ayahs%3Bdocument.getElementById('list').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22ref%22%3E13%3A%24%7Ba.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20(%24%7Ba.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Btr%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%3E%24%7Btf%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D).catch(()%3D%3E%7Bdocument.getElementById('list').innerHTML%3D'%3Cdiv%20class%3D%22status%22%3ECheck%20internet%20connection%20to%20load%20ayahs.%3C%2Fdiv%3E'%7D)%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E"  
+target="arrad-viewer">
+  Open Surah Ar'rad (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="arrad-frame" name="arrad-viewer" title="Surah Ar'rad Reader"></iframe>
+<style>
+  .ibrahim-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .ibrahim-link:hover {
+    background: #0f766e;
+  }
+  .ibrahim-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="ibrahim-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E14.%20Surah%20Ibrahim%20(%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85)%3C%2Ftitle%3E%3Cstyle%3E*%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dbody%7Bfont-family%3A-apple-system%2CBlinkMacSystemFont%2C%22Segoe%20UI%22%2CRoboto%2Csans-serif%3Bbackground%3A%23f3f4f6%3Bcolor%3A%23111827%3Bpadding%3A20px%2028px%7D.wrap%7Bmax-width%3A1100px%3Bmargin%3A0%20auto%7Dh1%7Bfont-size%3A22px%3Bfont-weight%3A700%3Bmargin-bottom%3A16px%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A12px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23d1d5db%3Bborder-radius%3A8px%3Bpadding%3A11px%2016px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcolor%3A%231f2937%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.active%7Bbackground%3A%230f766e%3Bborder-color%3A%230f766e%3Bcolor%3A%23fff%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e5e7eb%3Bborder-radius%3A10px%3Bpadding%3A18px%2024px%3Bmargin-bottom%3A16px%3Bbox-shadow%3A0%201px%202px%20rgba(0%2C0%2C0%2C.04)%7D.ref%7Bfont-size%3A13px%3Bcolor%3A%236b7280%3Bmargin-bottom%3A12px%7D.ar%7Bdirection%3Artl%3Btext-align%3Aright%3Bfont-size%3A26px%3Bline-height%3A2%3Bcolor%3A%23111827%3Bmargin-bottom%3A14px%7D.tr%7Bfont-size%3A15px%3Bcolor%3A%23374151%3Bline-height%3A1.6%7D.tf%7Bdisplay%3Anone%3Bmargin-top%3A10px%3Bpadding-top%3A10px%3Bborder-top%3A1px%20dashed%20%23e5e7eb%3Bfont-size%3A13px%3Bcolor%3A%234b5563%7Dbody.mode-read%20.tr%2Cbody.mode-read%20.tf%7Bdisplay%3Anone%7Dbody.mode-tafseer%20.tf%7Bdisplay%3Ablock%7D.status%7Btext-align%3Acenter%3Bpadding%3A30px%3Bcolor%3A%236b7280%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E14.%20Surah%20Ibrahim%20(%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%20active%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('tafseer'%2Cthis)%22%3ETafseer%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22toggleFS()%22%3EFull%20Screen%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3E%3Cdiv%20class%3D%22status%22%3ELoading%20all%2052%20ayahs...%3C%2Fdiv%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20setMode(m%2Cel)%7Bdocument.body.className%3Dm%3D%3D%3D'read'%3F'mode-read'%3Am%3D%3D%3D'tafseer'%3F'mode-tafseer'%3A''%3Bdocument.querySelectorAll('.tab').forEach((b%2Ci)%3D%3E%7Bif(i%3C3)b.classList.remove('active')%7D)%3Bel.classList.add('active')%7Dfunction%20toggleFS()%7Bif(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()%3D%3E%7B%7D)%3Belse%20document.exitFullscreen()%7Dfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F14%2Feditions%2Fquran-uthmani%2Cen.sahih%2Cen.maududi').then(r%3D%3Er.json()).then(d%3D%3E%7Bconst%20ar%3Dd.data%5B0%5D.ayahs%2Ctr%3Dd.data%5B1%5D.ayahs%2Ctf%3Dd.data%5B2%5D.ayahs%3Bdocument.getElementById('list').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22ref%22%3E14%3A%24%7Ba.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20(%24%7Ba.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Btr%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%3E%24%7Btf%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D).catch(()%3D%3E%7Bdocument.getElementById('list').innerHTML%3D'%3Cdiv%20class%3D%22status%22%3ECheck%20internet%20connection%20to%20load%20ayahs.%3C%2Fdiv%3E'%7D)%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E"  
+target="ibrahim-viewer">
+  Open Surah Ibrahim (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="ibrahim-frame" name="ibrahim-viewer" title="Surah Ibrahim Reader"></iframe>
+<style>
+  .hijr-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .hijr-link:hover {
+    background: #0f766e;
+  }
+  .hijr-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="hijr-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E15.%20Surah%20Al-Hijr%20(%D8%A7%D9%84%D8%AD%D8%AC%D8%B1)%3C%2Ftitle%3E%3Cstyle%3E*%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dbody%7Bfont-family%3A-apple-system%2CBlinkMacSystemFont%2C%22Segoe%20UI%22%2CRoboto%2Csans-serif%3Bbackground%3A%23f3f4f6%3Bcolor%3A%23111827%3Bpadding%3A20px%2028px%7D.wrap%7Bmax-width%3A1100px%3Bmargin%3A0%20auto%7Dh1%7Bfont-size%3A22px%3Bfont-weight%3A700%3Bmargin-bottom%3A16px%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A12px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23d1d5db%3Bborder-radius%3A8px%3Bpadding%3A11px%2016px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcolor%3A%231f2937%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.active%7Bbackground%3A%230f766e%3Bborder-color%3A%230f766e%3Bcolor%3A%23fff%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e5e7eb%3Bborder-radius%3A10px%3Bpadding%3A18px%2024px%3Bmargin-bottom%3A16px%3Bbox-shadow%3A0%201px%202px%20rgba(0%2C0%2C0%2C.04)%7D.ref%7Bfont-size%3A13px%3Bcolor%3A%236b7280%3Bmargin-bottom%3A12px%7D.ar%7Bdirection%3Artl%3Btext-align%3Aright%3Bfont-size%3A26px%3Bline-height%3A2%3Bcolor%3A%23111827%3Bmargin-bottom%3A14px%7D.tr%7Bfont-size%3A15px%3Bcolor%3A%23374151%3Bline-height%3A1.6%7D.tf%7Bdisplay%3Anone%3Bmargin-top%3A10px%3Bpadding-top%3A10px%3Bborder-top%3A1px%20dashed%20%23e5e7eb%3Bfont-size%3A13px%3Bcolor%3A%234b5563%7Dbody.mode-read%20.tr%2Cbody.mode-read%20.tf%7Bdisplay%3Anone%7Dbody.mode-tafseer%20.tf%7Bdisplay%3Ablock%7D.status%7Btext-align%3Acenter%3Bpadding%3A30px%3Bcolor%3A%236b7280%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E15.%20Surah%20Al-Hijr%20(%D8%A7%D9%84%D8%AD%D8%AC%D8%B1)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%20active%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('tafseer'%2Cthis)%22%3ETafseer%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22toggleFS()%22%3EFull%20Screen%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3E%3Cdiv%20class%3D%22status%22%3ELoading%20all%2099%20ayahs...%3C%2Fdiv%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20setMode(m%2Cel)%7Bdocument.body.className%3Dm%3D%3D%3D'read'%3F'mode-read'%3Am%3D%3D%3D'tafseer'%3F'mode-tafseer'%3A''%3Bdocument.querySelectorAll('.tab').forEach((b%2Ci)%3D%3E%7Bif(i%3C3)b.classList.remove('active')%7D)%3Bel.classList.add('active')%7Dfunction%20toggleFS()%7Bif(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()%3D%3E%7B%7D)%3Belse%20document.exitFullscreen()%7Dfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F15%2Feditions%2Fquran-uthmani%2Cen.sahih%2Cen.maududi').then(r%3D%3Er.json()).then(d%3D%3E%7Bconst%20ar%3Dd.data%5B0%5D.ayahs%2Ctr%3Dd.data%5B1%5D.ayahs%2Ctf%3Dd.data%5B2%5D.ayahs%3Bdocument.getElementById('list').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22ref%22%3E15%3A%24%7Ba.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20(%24%7Ba.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Btr%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%3E%24%7Btf%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D).catch(()%3D%3E%7Bdocument.getElementById('list').innerHTML%3D'%3Cdiv%20class%3D%22status%22%3ECheck%20internet%20connection%20to%20load%20ayahs.%3C%2Fdiv%3E'%7D)%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E"  
+target="hijr-viewer">
+  Open Surah Al-Hijr (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="hijr-frame" name="hijr-viewer" title="Surah Al-Hijr Reader"></iframe>
+<style>
+  .nahl-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .nahl-link:hover {
+    background: #0f766e;
+  }
+  .nahl-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="nahl-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E16.%20Surah%20An-Nahl%20(%D8%A7%D9%84%D9%86%D8%AD%D9%84)%3C%2Ftitle%3E%3Cstyle%3E*%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dbody%7Bfont-family%3A-apple-system%2CBlinkMacSystemFont%2C%22Segoe%20UI%22%2CRoboto%2Csans-serif%3Bbackground%3A%23f3f4f6%3Bcolor%3A%23111827%3Bpadding%3A20px%2028px%7D.wrap%7Bmax-width%3A1100px%3Bmargin%3A0%20auto%7Dh1%7Bfont-size%3A22px%3Bfont-weight%3A700%3Bmargin-bottom%3A16px%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A12px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23d1d5db%3Bborder-radius%3A8px%3Bpadding%3A11px%2016px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcolor%3A%231f2937%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.active%7Bbackground%3A%230f766e%3Bborder-color%3A%230f766e%3Bcolor%3A%23fff%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e5e7eb%3Bborder-radius%3A10px%3Bpadding%3A18px%2024px%3Bmargin-bottom%3A16px%3Bbox-shadow%3A0%201px%202px%20rgba(0%2C0%2C0%2C.04)%7D.ref%7Bfont-size%3A13px%3Bcolor%3A%236b7280%3Bmargin-bottom%3A12px%7D.ar%7Bdirection%3Artl%3Btext-align%3Aright%3Bfont-size%3A26px%3Bline-height%3A2%3Bcolor%3A%23111827%3Bmargin-bottom%3A14px%7D.tr%7Bfont-size%3A15px%3Bcolor%3A%23374151%3Bline-height%3A1.6%7D.tf%7Bdisplay%3Anone%3Bmargin-top%3A10px%3Bpadding-top%3A10px%3Bborder-top%3A1px%20dashed%20%23e5e7eb%3Bfont-size%3A13px%3Bcolor%3A%234b5563%7Dbody.mode-read%20.tr%2Cbody.mode-read%20.tf%7Bdisplay%3Anone%7Dbody.mode-tafseer%20.tf%7Bdisplay%3Ablock%7D.status%7Btext-align%3Acenter%3Bpadding%3A30px%3Bcolor%3A%236b7280%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E16.%20Surah%20An-Nahl%20(%D8%A7%D9%84%D9%86%D8%AD%D9%84)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%20active%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('tafseer'%2Cthis)%22%3ETafseer%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22toggleFS()%22%3EFull%20Screen%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3E%3Cdiv%20class%3D%22status%22%3ELoading%20all%20128%20ayahs...%3C%2Fdiv%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20setMode(m%2Cel)%7Bdocument.body.className%3Dm%3D%3D%3D'read'%3F'mode-read'%3Am%3D%3D%3D'tafseer'%3F'mode-tafseer'%3A''%3Bdocument.querySelectorAll('.tab').forEach((b%2Ci)%3D%3E%7Bif(i%3C3)b.classList.remove('active')%7D)%3Bel.classList.add('active')%7Dfunction%20toggleFS()%7Bif(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()%3D%3E%7B%7D)%3Belse%20document.exitFullscreen()%7Dfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F16%2Feditions%2Fquran-uthmani%2Cen.sahih%2Cen.maududi').then(r%3D%3Er.json()).then(d%3D%3E%7Bconst%20ar%3Dd.data%5B0%5D.ayahs%2Ctr%3Dd.data%5B1%5D.ayahs%2Ctf%3Dd.data%5B2%5D.ayahs%3Bdocument.getElementById('list').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22ref%22%3E16%3A%24%7Ba.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20(%24%7Ba.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Btr%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%3E%24%7Btf%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D).catch(()%3D%3E%7Bdocument.getElementById('list').innerHTML%3D'%3Cdiv%20class%3D%22status%22%3ECheck%20internet%20connection%20to%20load%20ayahs.%3C%2Fdiv%3E'%7D)%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E"  
+target="nahl-viewer">
+  Open Surah An-Nahl (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="nahl-frame" name="nahl-viewer" title="Surah An-Nahl Reader"></iframe>
+<style>
+  .isra-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .isra-link:hover {
+    background: #0f766e;
+  }
+  .isra-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="isra-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E17.%20Surah%20Al-Isra%20(%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1)%3C%2Ftitle%3E%3Cstyle%3E*%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dbody%7Bfont-family%3A-apple-system%2CBlinkMacSystemFont%2C%22Segoe%20UI%22%2CRoboto%2Csans-serif%3Bbackground%3A%23f3f4f6%3Bcolor%3A%23111827%3Bpadding%3A20px%2028px%7D.wrap%7Bmax-width%3A1100px%3Bmargin%3A0%20auto%7Dh1%7Bfont-size%3A22px%3Bfont-weight%3A700%3Bmargin-bottom%3A16px%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A12px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23d1d5db%3Bborder-radius%3A8px%3Bpadding%3A11px%2016px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcolor%3A%231f2937%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.active%7Bbackground%3A%230f766e%3Bborder-color%3A%230f766e%3Bcolor%3A%23fff%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e5e7eb%3Bborder-radius%3A10px%3Bpadding%3A18px%2024px%3Bmargin-bottom%3A16px%3Bbox-shadow%3A0%201px%202px%20rgba(0%2C0%2C0%2C.04)%7D.ref%7Bfont-size%3A13px%3Bcolor%3A%236b7280%3Bmargin-bottom%3A12px%7D.ar%7Bdirection%3Artl%3Btext-align%3Aright%3Bfont-size%3A26px%3Bline-height%3A2%3Bcolor%3A%23111827%3Bmargin-bottom%3A14px%7D.tr%7Bfont-size%3A15px%3Bcolor%3A%23374151%3Bline-height%3A1.6%7D.tf%7Bdisplay%3Anone%3Bmargin-top%3A10px%3Bpadding-top%3A10px%3Bborder-top%3A1px%20dashed%20%23e5e7eb%3Bfont-size%3A13px%3Bcolor%3A%234b5563%7Dbody.mode-read%20.tr%2Cbody.mode-read%20.tf%7Bdisplay%3Anone%7Dbody.mode-tafseer%20.tf%7Bdisplay%3Ablock%7D.status%7Btext-align%3Acenter%3Bpadding%3A30px%3Bcolor%3A%236b7280%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E17.%20Surah%20Al-Isra%20(%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%20active%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('tafseer'%2Cthis)%22%3ETafseer%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22toggleFS()%22%3EFull%20Screen%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3E%3Cdiv%20class%3D%22status%22%3ELoading%20all%20111%20ayahs...%3C%2Fdiv%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20setMode(m%2Cel)%7Bdocument.body.className%3Dm%3D%3D%3D'read'%3F'mode-read'%3Am%3D%3D%3D'tafseer'%3F'mode-tafseer'%3A''%3Bdocument.querySelectorAll('.tab').forEach((b%2Ci)%3D%3E%7Bif(i%3C3)b.classList.remove('active')%7D)%3Bel.classList.add('active')%7Dfunction%20toggleFS()%7Bif(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()%3D%3E%7B%7D)%3Belse%20document.exitFullscreen()%7Dfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F17%2Feditions%2Fquran-uthmani%2Cen.sahih%2Cen.maududi').then(r%3D%3Er.json()).then(d%3D%3E%7Bconst%20ar%3Dd.data%5B0%5D.ayahs%2Ctr%3Dd.data%5B1%5D.ayahs%2Ctf%3Dd.data%5B2%5D.ayahs%3Bdocument.getElementById('list').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22ref%22%3E17%3A%24%7Ba.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20(%24%7Ba.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Btr%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%3E%24%7Btf%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D).catch(()%3D%3E%7Bdocument.getElementById('list').innerHTML%3D'%3Cdiv%20class%3D%22status%22%3ECheck%20internet%20connection%20to%20load%20ayahs.%3C%2Fdiv%3E'%7D)%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E"  
+target="isra-viewer">
+  Open Surah Al-Isra (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="isra-frame" name="isra-viewer" title="Surah Al-Isra Reader"></iframe>
+<style>
+  .kahf-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .kahf-link:hover {
+    background: #0f766e;
+  }
+  .kahf-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="kahf-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E18.%20Surah%20Al-Kahf%20(%D8%A7%D9%84%D9%83%D9%87%D9%81)%3C%2Ftitle%3E%3Cstyle%3E*%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dbody%7Bfont-family%3A-apple-system%2CBlinkMacSystemFont%2C%22Segoe%20UI%22%2CRoboto%2Csans-serif%3Bbackground%3A%23f3f4f6%3Bcolor%3A%23111827%3Bpadding%3A20px%2028px%7D.wrap%7Bmax-width%3A1100px%3Bmargin%3A0%20auto%7Dh1%7Bfont-size%3A22px%3Bfont-weight%3A700%3Bmargin-bottom%3A16px%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A12px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23d1d5db%3Bborder-radius%3A8px%3Bpadding%3A11px%2016px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcolor%3A%231f2937%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.active%7Bbackground%3A%230f766e%3Bborder-color%3A%230f766e%3Bcolor%3A%23fff%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e5e7eb%3Bborder-radius%3A10px%3Bpadding%3A18px%2024px%3Bmargin-bottom%3A16px%3Bbox-shadow%3A0%201px%202px%20rgba(0%2C0%2C0%2C.04)%7D.ref%7Bfont-size%3A13px%3Bcolor%3A%236b7280%3Bmargin-bottom%3A12px%7D.ar%7Bdirection%3Artl%3Btext-align%3Aright%3Bfont-size%3A26px%3Bline-height%3A2%3Bcolor%3A%23111827%3Bmargin-bottom%3A14px%7D.tr%7Bfont-size%3A15px%3Bcolor%3A%23374151%3Bline-height%3A1.6%7D.tf%7Bdisplay%3Anone%3Bmargin-top%3A10px%3Bpadding-top%3A10px%3Bborder-top%3A1px%20dashed%20%23e5e7eb%3Bfont-size%3A13px%3Bcolor%3A%234b5563%7Dbody.mode-read%20.tr%2Cbody.mode-read%20.tf%7Bdisplay%3Anone%7Dbody.mode-tafseer%20.tf%7Bdisplay%3Ablock%7D.status%7Btext-align%3Acenter%3Bpadding%3A30px%3Bcolor%3A%236b7280%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E18.%20Surah%20Al-Kahf%20(%D8%A7%D9%84%D9%83%D9%87%D9%81)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%20active%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('tafseer'%2Cthis)%22%3ETafseer%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22toggleFS()%22%3EFull%20Screen%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3E%3Cdiv%20class%3D%22status%22%3ELoading%20all%20110%20ayahs...%3C%2Fdiv%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20setMode(m%2Cel)%7Bdocument.body.className%3Dm%3D%3D%3D'read'%3F'mode-read'%3Am%3D%3D%3D'tafseer'%3F'mode-tafseer'%3A''%3Bdocument.querySelectorAll('.tab').forEach((b%2Ci)%3D%3E%7Bif(i%3C3)b.classList.remove('active')%7D)%3Bel.classList.add('active')%7Dfunction%20toggleFS()%7Bif(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()%3D%3E%7B%7D)%3Belse%20document.exitFullscreen()%7Dfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F18%2Feditions%2Fquran-uthmani%2Cen.sahih%2Cen.maududi').then(r%3D%3Er.json()).then(d%3D%3E%7Bconst%20ar%3Dd.data%5B0%5D.ayahs%2Ctr%3Dd.data%5B1%5D.ayahs%2Ctf%3Dd.data%5B2%5D.ayahs%3Bdocument.getElementById('list').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22ref%22%3E18%3A%24%7Ba.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20(%24%7Ba.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Btr%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%3E%24%7Btf%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D).catch(()%3D%3E%7Bdocument.getElementById('list').innerHTML%3D'%3Cdiv%20class%3D%22status%22%3ECheck%20internet%20connection%20to%20load%20ayahs.%3C%2Fdiv%3E'%7D)%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E"  
+target="kahf-viewer">
+  Open Surah Al-Kahf (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="kahf-frame" name="kahf-viewer" title="Surah Al-Kahf Reader"></iframe>
+<style>
+  .maryam-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .maryam-link:hover {
+    background: #0f766e;
+  }
+  .maryam-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="maryam-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E19.%20Surah%20Maryam%20(%D9%85%D8%B1%D9%8A%D9%85)%3C%2Ftitle%3E%3Cstyle%3E*%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dbody%7Bfont-family%3A-apple-system%2CBlinkMacSystemFont%2C%22Segoe%20UI%22%2CRoboto%2Csans-serif%3Bbackground%3A%23f3f4f6%3Bcolor%3A%23111827%3Bpadding%3A20px%2028px%7D.wrap%7Bmax-width%3A1100px%3Bmargin%3A0%20auto%7Dh1%7Bfont-size%3A22px%3Bfont-weight%3A700%3Bmargin-bottom%3A16px%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A12px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23d1d5db%3Bborder-radius%3A8px%3Bpadding%3A11px%2016px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcolor%3A%231f2937%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.active%7Bbackground%3A%230f766e%3Bborder-color%3A%230f766e%3Bcolor%3A%23fff%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e5e7eb%3Bborder-radius%3A10px%3Bpadding%3A18px%2024px%3Bmargin-bottom%3A16px%3Bbox-shadow%3A0%201px%202px%20rgba(0%2C0%2C0%2C.04)%7D.ref%7Bfont-size%3A13px%3Bcolor%3A%236b7280%3Bmargin-bottom%3A12px%7D.ar%7Bdirection%3Artl%3Btext-align%3Aright%3Bfont-size%3A26px%3Bline-height%3A2%3Bcolor%3A%23111827%3Bmargin-bottom%3A14px%7D.tr%7Bfont-size%3A15px%3Bcolor%3A%23374151%3Bline-height%3A1.6%7D.tf%7Bdisplay%3Anone%3Bmargin-top%3A10px%3Bpadding-top%3A10px%3Bborder-top%3A1px%20dashed%20%23e5e7eb%3Bfont-size%3A13px%3Bcolor%3A%234b5563%7Dbody.mode-read%20.tr%2Cbody.mode-read%20.tf%7Bdisplay%3Anone%7Dbody.mode-tafseer%20.tf%7Bdisplay%3Ablock%7D.status%7Btext-align%3Acenter%3Bpadding%3A30px%3Bcolor%3A%236b7280%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E19.%20Surah%20Maryam%20(%D9%85%D8%B1%D9%8A%D9%85)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%20active%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('tafseer'%2Cthis)%22%3ETafseer%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22toggleFS()%22%3EFull%20Screen%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3E%3Cdiv%20class%3D%22status%22%3ELoading%20all%2098%20ayahs...%3C%2Fdiv%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20setMode(m%2Cel)%7Bdocument.body.className%3Dm%3D%3D%3D'read'%3F'mode-read'%3Am%3D%3D%3D'tafseer'%3F'mode-tafseer'%3A''%3Bdocument.querySelectorAll('.tab').forEach((b%2Ci)%3D%3E%7Bif(i%3C3)b.classList.remove('active')%7D)%3Bel.classList.add('active')%7Dfunction%20toggleFS()%7Bif(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()%3D%3E%7B%7D)%3Belse%20document.exitFullscreen()%7Dfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F19%2Feditions%2Fquran-uthmani%2Cen.sahih%2Cen.maududi').then(r%3D%3Er.json()).then(d%3D%3E%7Bconst%20ar%3Dd.data%5B0%5D.ayahs%2Ctr%3Dd.data%5B1%5D.ayahs%2Ctf%3Dd.data%5B2%5D.ayahs%3Bdocument.getElementById('list').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22ref%22%3E19%3A%24%7Ba.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20(%24%7Ba.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Btr%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%3E%24%7Btf%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D).catch(()%3D%3E%7Bdocument.getElementById('list').innerHTML%3D'%3Cdiv%20class%3D%22status%22%3ECheck%20internet%20connection%20to%20load%20ayahs.%3C%2Fdiv%3E'%7D)%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E"  
+target="maryam-viewer">
+  Open Surah Maryam (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="maryam-frame" name="maryam-viewer" title="Surah Maryam Reader"></iframe>
+<style>
+  .taha-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .taha-link:hover {
+    background: #0f766e;
+  }
+  .taha-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="taha-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E20.%20Surah%20Ta-Ha%20(%D8%B7%D9%87)%3C%2Ftitle%3E%3Cstyle%3E*%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dbody%7Bfont-family%3A-apple-system%2CBlinkMacSystemFont%2C%22Segoe%20UI%22%2CRoboto%2Csans-serif%3Bbackground%3A%23f3f4f6%3Bcolor%3A%23111827%3Bpadding%3A20px%2028px%7D.wrap%7Bmax-width%3A1100px%3Bmargin%3A0%20auto%7Dh1%7Bfont-size%3A22px%3Bfont-weight%3A700%3Bmargin-bottom%3A16px%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A12px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23d1d5db%3Bborder-radius%3A8px%3Bpadding%3A11px%2016px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcolor%3A%231f2937%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.active%7Bbackground%3A%230f766e%3Bborder-color%3A%230f766e%3Bcolor%3A%23fff%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e5e7eb%3Bborder-radius%3A10px%3Bpadding%3A18px%2024px%3Bmargin-bottom%3A16px%3Bbox-shadow%3A0%201px%202px%20rgba(0%2C0%2C0%2C.04)%7D.ref%7Bfont-size%3A13px%3Bcolor%3A%236b7280%3Bmargin-bottom%3A12px%7D.ar%7Bdirection%3Artl%3Btext-align%3Aright%3Bfont-size%3A26px%3Bline-height%3A2%3Bcolor%3A%23111827%3Bmargin-bottom%3A14px%7D.tr%7Bfont-size%3A15px%3Bcolor%3A%23374151%3Bline-height%3A1.6%7D.tf%7Bdisplay%3Anone%3Bmargin-top%3A10px%3Bpadding-top%3A10px%3Bborder-top%3A1px%20dashed%20%23e5e7eb%3Bfont-size%3A13px%3Bcolor%3A%234b5563%7Dbody.mode-read%20.tr%2Cbody.mode-read%20.tf%7Bdisplay%3Anone%7Dbody.mode-tafseer%20.tf%7Bdisplay%3Ablock%7D.status%7Btext-align%3Acenter%3Bpadding%3A30px%3Bcolor%3A%236b7280%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E20.%20Surah%20Ta-Ha%20(%D8%B7%D9%87)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%20active%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('tafseer'%2Cthis)%22%3ETafseer%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22toggleFS()%22%3EFull%20Screen%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3E%3Cdiv%20class%3D%22status%22%3ELoading%20all%20135%20ayahs...%3C%2Fdiv%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20setMode(m%2Cel)%7Bdocument.body.className%3Dm%3D%3D%3D'read'%3F'mode-read'%3Am%3D%3D%3D'tafseer'%3F'mode-tafseer'%3A''%3Bdocument.querySelectorAll('.tab').forEach((b%2Ci)%3D%3E%7Bif(i%3C3)b.classList.remove('active')%7D)%3Bel.classList.add('active')%7Dfunction%20toggleFS()%7Bif(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()%3D%3E%7B%7D)%3Belse%20document.exitFullscreen()%7Dfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F20%2Feditions%2Fquran-uthmani%2Cen.sahih%2Cen.maududi').then(r%3D%3Er.json()).then(d%3D%3E%7Bconst%20ar%3Dd.data%5B0%5D.ayahs%2Ctr%3Dd.data%5B1%5D.ayahs%2Ctf%3Dd.data%5B2%5D.ayahs%3Bdocument.getElementById('list').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22ref%22%3E20%3A%24%7Ba.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20(%24%7Ba.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Btr%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%3E%24%7Btf%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D).catch(()%3D%3E%7Bdocument.getElementById('list').innerHTML%3D'%3Cdiv%20class%3D%22status%22%3ECheck%20internet%20connection%20to%20load%20ayahs.%3C%2Fdiv%3E'%7D)%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E"  
+target="taha-viewer">
+  Open Surah Ta-ha (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="taha-frame" name="taha-viewer" title="Surah Ta-ha Reader"></iframe>
+<style>
+  .anbiya-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .anbiya-link:hover {
+    background: #0f766e;
+  }
+  .anbiya-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="anbiya-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E21.%20Surah%20Al-Anbiya%20(%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D9%8A%D8%A7%D8%A1)%3C%2Ftitle%3E%3Cstyle%3E*%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dbody%7Bfont-family%3A-apple-system%2CBlinkMacSystemFont%2C%22Segoe%20UI%22%2CRoboto%2Csans-serif%3Bbackground%3A%23f3f4f6%3Bcolor%3A%23111827%3Bpadding%3A20px%2028px%7D.wrap%7Bmax-width%3A1100px%3Bmargin%3A0%20auto%7Dh1%7Bfont-size%3A22px%3Bfont-weight%3A700%3Bmargin-bottom%3A16px%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A12px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23d1d5db%3Bborder-radius%3A8px%3Bpadding%3A11px%2016px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcolor%3A%231f2937%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.active%7Bbackground%3A%230f766e%3Bborder-color%3A%230f766e%3Bcolor%3A%23fff%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e5e7eb%3Bborder-radius%3A10px%3Bpadding%3A18px%2024px%3Bmargin-bottom%3A16px%3Bbox-shadow%3A0%201px%202px%20rgba(0%2C0%2C0%2C.04)%7D.ref%7Bfont-size%3A13px%3Bcolor%3A%236b7280%3Bmargin-bottom%3A12px%7D.ar%7Bdirection%3Artl%3Btext-align%3Aright%3Bfont-size%3A26px%3Bline-height%3A2%3Bcolor%3A%23111827%3Bmargin-bottom%3A14px%7D.tr%7Bfont-size%3A15px%3Bcolor%3A%23374151%3Bline-height%3A1.6%7D.tf%7Bdisplay%3Anone%3Bmargin-top%3A10px%3Bpadding-top%3A10px%3Bborder-top%3A1px%20dashed%20%23e5e7eb%3Bfont-size%3A13px%3Bcolor%3A%234b5563%7Dbody.mode-read%20.tr%2Cbody.mode-read%20.tf%7Bdisplay%3Anone%7Dbody.mode-tafseer%20.tf%7Bdisplay%3Ablock%7D.status%7Btext-align%3Acenter%3Bpadding%3A30px%3Bcolor%3A%236b7280%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E21.%20Surah%20Al-Anbiya%20(%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D9%8A%D8%A7%D8%A1)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%20active%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('tafseer'%2Cthis)%22%3ETafseer%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22toggleFS()%22%3EFull%20Screen%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3E%3Cdiv%20class%3D%22status%22%3ELoading%20all%20112%20ayahs...%3C%2Fdiv%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20setMode(m%2Cel)%7Bdocument.body.className%3Dm%3D%3D%3D'read'%3F'mode-read'%3Am%3D%3D%3D'tafseer'%3F'mode-tafseer'%3A''%3Bdocument.querySelectorAll('.tab').forEach((b%2Ci)%3D%3E%7Bif(i%3C3)b.classList.remove('active')%7D)%3Bel.classList.add('active')%7Dfunction%20toggleFS()%7Bif(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()%3D%3E%7B%7D)%3Belse%20document.exitFullscreen()%7Dfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F21%2Feditions%2Fquran-uthmani%2Cen.sahih%2Cen.maududi').then(r%3D%3Er.json()).then(d%3D%3E%7Bconst%20ar%3Dd.data%5B0%5D.ayahs%2Ctr%3Dd.data%5B1%5D.ayahs%2Ctf%3Dd.data%5B2%5D.ayahs%3Bdocument.getElementById('list').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22ref%22%3E21%3A%24%7Ba.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20(%24%7Ba.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Btr%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%3E%24%7Btf%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D).catch(()%3D%3E%7Bdocument.getElementById('list').innerHTML%3D'%3Cdiv%20class%3D%22status%22%3ECheck%20internet%20connection%20to%20load%20ayahs.%3C%2Fdiv%3E'%7D)%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E"  
+target="anbiya-viewer">
+  Open Surah Al-Anbiya (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="anbiya-frame" name="anbiya-viewer" title="Surah Al-Anbiya Reader"></iframe>
+<style>
+  .hajj-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .hajj-link:hover {
+    background: #0f766e;
+  }
+  .hajj-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="hajj-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E22.%20Surah%20Al-Hajj%20(%D8%A7%D9%84%D8%AD%D8%AC)%3C%2Ftitle%3E%3Cstyle%3E*%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dbody%7Bfont-family%3A-apple-system%2CBlinkMacSystemFont%2C%22Segoe%20UI%22%2CRoboto%2Csans-serif%3Bbackground%3A%23f3f4f6%3Bcolor%3A%23111827%3Bpadding%3A20px%2028px%7D.wrap%7Bmax-width%3A1100px%3Bmargin%3A0%20auto%7Dh1%7Bfont-size%3A22px%3Bfont-weight%3A700%3Bmargin-bottom%3A16px%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A12px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23d1d5db%3Bborder-radius%3A8px%3Bpadding%3A11px%2016px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcolor%3A%231f2937%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.active%7Bbackground%3A%230f766e%3Bborder-color%3A%230f766e%3Bcolor%3A%23fff%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e5e7eb%3Bborder-radius%3A10px%3Bpadding%3A18px%2024px%3Bmargin-bottom%3A16px%3Bbox-shadow%3A0%201px%202px%20rgba(0%2C0%2C0%2C.04)%7D.ref%7Bfont-size%3A13px%3Bcolor%3A%236b7280%3Bmargin-bottom%3A12px%7D.ar%7Bdirection%3Artl%3Btext-align%3Aright%3Bfont-size%3A26px%3Bline-height%3A2%3Bcolor%3A%23111827%3Bmargin-bottom%3A14px%7D.tr%7Bfont-size%3A15px%3Bcolor%3A%23374151%3Bline-height%3A1.6%7D.tf%7Bdisplay%3Anone%3Bmargin-top%3A10px%3Bpadding-top%3A10px%3Bborder-top%3A1px%20dashed%20%23e5e7eb%3Bfont-size%3A13px%3Bcolor%3A%234b5563%7Dbody.mode-read%20.tr%2Cbody.mode-read%20.tf%7Bdisplay%3Anone%7Dbody.mode-tafseer%20.tf%7Bdisplay%3Ablock%7D.status%7Btext-align%3Acenter%3Bpadding%3A30px%3Bcolor%3A%236b7280%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E22.%20Surah%20Al-Hajj%20(%D8%A7%D9%84%D8%AD%D8%AC)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%20active%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('tafseer'%2Cthis)%22%3ETafseer%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22toggleFS()%22%3EFull%20Screen%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3E%3Cdiv%20class%3D%22status%22%3ELoading%20all%2078%20ayahs...%3C%2Fdiv%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20setMode(m%2Cel)%7Bdocument.body.className%3Dm%3D%3D%3D'read'%3F'mode-read'%3Am%3D%3D%3D'tafseer'%3F'mode-tafseer'%3A''%3Bdocument.querySelectorAll('.tab').forEach((b%2Ci)%3D%3E%7Bif(i%3C3)b.classList.remove('active')%7D)%3Bel.classList.add('active')%7Dfunction%20toggleFS()%7Bif(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()%3D%3E%7B%7D)%3Belse%20document.exitFullscreen()%7Dfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F22%2Feditions%2Fquran-uthmani%2Cen.sahih%2Cen.maududi').then(r%3D%3Er.json()).then(d%3D%3E%7Bconst%20ar%3Dd.data%5B0%5D.ayahs%2Ctr%3Dd.data%5B1%5D.ayahs%2Ctf%3Dd.data%5B2%5D.ayahs%3Bdocument.getElementById('list').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22ref%22%3E22%3A%24%7Ba.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20(%24%7Ba.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Btr%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%3E%24%7Btf%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D).catch(()%3D%3E%7Bdocument.getElementById('list').innerHTML%3D'%3Cdiv%20class%3D%22status%22%3ECheck%20internet%20connection%20to%20load%20ayahs.%3C%2Fdiv%3E'%7D)%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E"  
+target="hajj-viewer">
+  Open Surah Hajj (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="hajj-frame" name="hajj-viewer" title="Surah Hajj Reader"></iframe>
+<style>
+  .muminun-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .muminun-link:hover {
+    background: #0f766e;
+  }
+  .muminun-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="muminun-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E23.%20Surah%20Al-Mu'minun%20(%D8%A7%D9%84%D9%85%D8%A4%D9%85%D9%86%D9%88%D9%86)%3C%2Ftitle%3E%3Cstyle%3E*%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dbody%7Bfont-family%3A-apple-system%2CBlinkMacSystemFont%2C%22Segoe%20UI%22%2CRoboto%2Csans-serif%3Bbackground%3A%23f3f4f6%3Bcolor%3A%23111827%3Bpadding%3A20px%2028px%7D.wrap%7Bmax-width%3A1100px%3Bmargin%3A0%20auto%7Dh1%7Bfont-size%3A22px%3Bfont-weight%3A700%3Bmargin-bottom%3A16px%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A12px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23d1d5db%3Bborder-radius%3A8px%3Bpadding%3A11px%2016px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcolor%3A%231f2937%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.active%7Bbackground%3A%230f766e%3Bborder-color%3A%230f766e%3Bcolor%3A%23fff%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e5e7eb%3Bborder-radius%3A10px%3Bpadding%3A18px%2024px%3Bmargin-bottom%3A16px%3Bbox-shadow%3A0%201px%202px%20rgba(0%2C0%2C0%2C.04)%7D.ref%7Bfont-size%3A13px%3Bcolor%3A%236b7280%3Bmargin-bottom%3A12px%7D.ar%7Bdirection%3Artl%3Btext-align%3Aright%3Bfont-size%3A26px%3Bline-height%3A2%3Bcolor%3A%23111827%3Bmargin-bottom%3A14px%7D.tr%7Bfont-size%3A15px%3Bcolor%3A%23374151%3Bline-height%3A1.6%7D.tf%7Bdisplay%3Anone%3Bmargin-top%3A10px%3Bpadding-top%3A10px%3Bborder-top%3A1px%20dashed%20%23e5e7eb%3Bfont-size%3A13px%3Bcolor%3A%234b5563%7Dbody.mode-read%20.tr%2Cbody.mode-read%20.tf%7Bdisplay%3Anone%7Dbody.mode-tafseer%20.tf%7Bdisplay%3Ablock%7D.status%7Btext-align%3Acenter%3Bpadding%3A30px%3Bcolor%3A%236b7280%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E23.%20Surah%20Al-Mu'minun%20(%D8%A7%D9%84%D9%85%D8%A4%D9%85%D9%86%D9%88%D9%86)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%20active%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('tafseer'%2Cthis)%22%3ETafseer%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22toggleFS()%22%3EFull%20Screen%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3E%3Cdiv%20class%3D%22status%22%3ELoading%20all%20118%20ayahs...%3C%2Fdiv%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20setMode(m%2Cel)%7Bdocument.body.className%3Dm%3D%3D%3D'read'%3F'mode-read'%3Am%3D%3D%3D'tafseer'%3F'mode-tafseer'%3A''%3Bdocument.querySelectorAll('.tab').forEach((b%2Ci)%3D%3E%7Bif(i%3C3)b.classList.remove('active')%7D)%3Bel.classList.add('active')%7Dfunction%20toggleFS()%7Bif(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()%3D%3E%7B%7D)%3Belse%20document.exitFullscreen()%7Dfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F23%2Feditions%2Fquran-uthmani%2Cen.sahih%2Cen.maududi').then(r%3D%3Er.json()).then(d%3D%3E%7Bconst%20ar%3Dd.data%5B0%5D.ayahs%2Ctr%3Dd.data%5B1%5D.ayahs%2Ctf%3Dd.data%5B2%5D.ayahs%3Bdocument.getElementById('list').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22ref%22%3E23%3A%24%7Ba.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20(%24%7Ba.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Btr%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%3E%24%7Btf%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D).catch(()%3D%3E%7Bdocument.getElementById('list').innerHTML%3D'%3Cdiv%20class%3D%22status%22%3ECheck%20internet%20connection%20to%20load%20ayahs.%3C%2Fdiv%3E'%7D)%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E"  
+target="muminun-viewer">
+  Open Surah Muminun (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="muminun-frame" name="muminun-viewer" title="Surah Muminun Reader"></iframe>
+<style>
+  .nur-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .nur-link:hover {
+    background: #0f766e;
+  }
+  .nur-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="nur-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E24.%20Surah%20An-Nur%20(%D8%A7%D9%84%D9%86%D9%88%D8%B1)%3C%2Ftitle%3E%3Cstyle%3E*%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dbody%7Bfont-family%3A-apple-system%2CBlinkMacSystemFont%2C%22Segoe%20UI%22%2CRoboto%2Csans-serif%3Bbackground%3A%23f3f4f6%3Bcolor%3A%23111827%3Bpadding%3A20px%2028px%7D.wrap%7Bmax-width%3A1100px%3Bmargin%3A0%20auto%7Dh1%7Bfont-size%3A22px%3Bfont-weight%3A700%3Bmargin-bottom%3A16px%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A12px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23d1d5db%3Bborder-radius%3A8px%3Bpadding%3A11px%2016px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcolor%3A%231f2937%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.active%7Bbackground%3A%230f766e%3Bborder-color%3A%230f766e%3Bcolor%3A%23fff%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e5e7eb%3Bborder-radius%3A10px%3Bpadding%3A18px%2024px%3Bmargin-bottom%3A16px%3Bbox-shadow%3A0%201px%202px%20rgba(0%2C0%2C0%2C.04)%7D.ref%7Bfont-size%3A13px%3Bcolor%3A%236b7280%3Bmargin-bottom%3A12px%7D.ar%7Bdirection%3Artl%3Btext-align%3Aright%3Bfont-size%3A26px%3Bline-height%3A2%3Bcolor%3A%23111827%3Bmargin-bottom%3A14px%7D.tr%7Bfont-size%3A15px%3Bcolor%3A%23374151%3Bline-height%3A1.6%7D.tf%7Bdisplay%3Anone%3Bmargin-top%3A10px%3Bpadding-top%3A10px%3Bborder-top%3A1px%20dashed%20%23e5e7eb%3Bfont-size%3A13px%3Bcolor%3A%234b5563%7Dbody.mode-read%20.tr%2Cbody.mode-read%20.tf%7Bdisplay%3Anone%7Dbody.mode-tafseer%20.tf%7Bdisplay%3Ablock%7D.status%7Btext-align%3Acenter%3Bpadding%3A30px%3Bcolor%3A%236b7280%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E24.%20Surah%20An-Nur%20(%D8%A7%D9%84%D9%86%D9%88%D8%B1)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%20active%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('tafseer'%2Cthis)%22%3ETafseer%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22toggleFS()%22%3EFull%20Screen%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3E%3Cdiv%20class%3D%22status%22%3ELoading%20all%2064%20ayahs...%3C%2Fdiv%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20setMode(m%2Cel)%7Bdocument.body.className%3Dm%3D%3D%3D'read'%3F'mode-read'%3Am%3D%3D%3D'tafseer'%3F'mode-tafseer'%3A''%3Bdocument.querySelectorAll('.tab').forEach((b%2Ci)%3D%3E%7Bif(i%3C3)b.classList.remove('active')%7D)%3Bel.classList.add('active')%7Dfunction%20toggleFS()%7Bif(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()%3D%3E%7B%7D)%3Belse%20document.exitFullscreen()%7Dfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F24%2Feditions%2Fquran-uthmani%2Cen.sahih%2Cen.maududi').then(r%3D%3Er.json()).then(d%3D%3E%7Bconst%20ar%3Dd.data%5B0%5D.ayahs%2Ctr%3Dd.data%5B1%5D.ayahs%2Ctf%3Dd.data%5B2%5D.ayahs%3Bdocument.getElementById('list').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22ref%22%3E24%3A%24%7Ba.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20(%24%7Ba.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Btr%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%3E%24%7Btf%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D).catch(()%3D%3E%7Bdocument.getElementById('list').innerHTML%3D'%3Cdiv%20class%3D%22status%22%3ECheck%20internet%20connection%20to%20load%20ayahs.%3C%2Fdiv%3E'%7D)%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E"  
+target="nur-viewer">
+  Open Surah An-Nur (Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="nur-frame" name="nur-viewer" title="Surah An-Nur Reader"></iframe>
+<style>
+  .furqan-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .furqan-link:hover {
+    background: #0f766e;
+  }
+  .furqan-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="furqan-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E25.%20Surah%20Al-Furqan%20(%D8%A7%D9%84%D9%81%D8%B1%D9%82%D8%A7%D9%86)%3C%2Ftitle%3E%3Cstyle%3E*%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dbody%7Bfont-family%3A-apple-system%2CBlinkMacSystemFont%2C%22Segoe%20UI%22%2CRoboto%2Csans-serif%3Bbackground%3A%23f3f4f6%3Bcolor%3A%23111827%3Bpadding%3A20px%2028px%7D.wrap%7Bmax-width%3A1100px%3Bmargin%3A0%20auto%7Dh1%7Bfont-size%3A22px%3Bfont-weight%3A700%3Bmargin-bottom%3A16px%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A12px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23d1d5db%3Bborder-radius%3A8px%3Bpadding%3A11px%2016px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcolor%3A%231f2937%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.active%7Bbackground%3A%230f766e%3Bborder-color%3A%230f766e%3Bcolor%3A%23fff%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e5e7eb%3Bborder-radius%3A10px%3Bpadding%3A18px%2024px%3Bmargin-bottom%3A16px%3Bbox-shadow%3A0%201px%202px%20rgba(0%2C0%2C0%2C.04)%7D.ref%7Bfont-size%3A13px%3Bcolor%3A%236b7280%3Bmargin-bottom%3A12px%7D.ar%7Bdirection%3Artl%3Btext-align%3Aright%3Bfont-size%3A26px%3Bline-height%3A2%3Bcolor%3A%23111827%3Bmargin-bottom%3A14px%7D.tr%7Bfont-size%3A15px%3Bcolor%3A%23374151%3Bline-height%3A1.6%7D.tf%7Bdisplay%3Anone%3Bmargin-top%3A10px%3Bpadding-top%3A10px%3Bborder-top%3A1px%20dashed%20%23e5e7eb%3Bfont-size%3A13px%3Bcolor%3A%234b5563%7Dbody.mode-read%20.tr%2Cbody.mode-read%20.tf%7Bdisplay%3Anone%7Dbody.mode-tafseer%20.tf%7Bdisplay%3Ablock%7D.status%7Btext-align%3Acenter%3Bpadding%3A30px%3Bcolor%3A%236b7280%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E25.%20Surah%20Al-Furqan%20(%D8%A7%D9%84%D9%81%D8%B1%D9%82%D8%A7%D9%86)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%20active%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('tafseer'%2Cthis)%22%3ETafseer%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22toggleFS()%22%3EFull%20Screen%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3E%3Cdiv%20class%3D%22status%22%3ELoading%20all%2077%20ayahs...%3C%2Fdiv%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20setMode(m%2Cel)%7Bdocument.body.className%3Dm%3D%3D%3D'read'%3F'mode-read'%3Am%3D%3D%3D'tafseer'%3F'mode-tafseer'%3A''%3Bdocument.querySelectorAll('.tab').forEach((b%2Ci)%3D%3E%7Bif(i%3C3)b.classList.remove('active')%7D)%3Bel.classList.add('active')%7Dfunction%20toggleFS()%7Bif(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()%3D%3E%7B%7D)%3Belse%20document.exitFullscreen()%7Dfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F25%2Feditions%2Fquran-uthmani%2Cen.sahih%2Cen.maududi').then(r%3D%3Er.json()).then(d%3D%3E%7Bconst%20ar%3Dd.data%5B0%5D.ayahs%2Ctr%3Dd.data%5B1%5D.ayahs%2Ctf%3Dd.data%5B2%5D.ayahs%3Bdocument.getElementById('list').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22ref%22%3E25%3A%24%7Ba.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20(%24%7Ba.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Btr%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%3E%24%7Btf%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D).catch(()%3D%3E%7Bdocument.getElementById('list').innerHTML%3D'%3Cdiv%20class%3D%22status%22%3ECheck%20internet%20connection%20to%20load%20ayahs.%3C%2Fdiv%3E'%7D)%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E"  
+target="furqan-viewer">
+  Open Surah Al-Furqan(Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="furqan-frame" name="furqan-viewer" title="Surah Al-Furqan Reader"></iframe>
+<style>
+  .shuara-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .shuara-link:hover {
+    background: #0f766e;
+  }
+  .shuara-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+
+<a class="shuara-link" href="data:text/html;charset=utf-8,%3C!DOCTYPE%20html%3E%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22UTF-8%22%3E%3Cmeta%20name%3D%22viewport%22%20content%3D%22width%3Ddevice-width%2Cinitial-scale%3D1%22%3E%3Ctitle%3E26.%20Surah%20Ash-Shu'ara%20(%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D8%A1)%3C%2Ftitle%3E%3Cstyle%3E*%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dbody%7Bfont-family%3A-apple-system%2CBlinkMacSystemFont%2C%22Segoe%20UI%22%2CRoboto%2Csans-serif%3Bbackground%3A%23f3f4f6%3Bcolor%3A%23111827%3Bpadding%3A20px%2028px%7D.wrap%7Bmax-width%3A1100px%3Bmargin%3A0%20auto%7Dh1%7Bfont-size%3A22px%3Bfont-weight%3A700%3Bmargin-bottom%3A16px%7D.tabs%7Bdisplay%3Agrid%3Bgrid-template-columns%3Arepeat(4%2C1fr)%3Bgap%3A12px%3Bmargin-bottom%3A20px%7D.tab%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23d1d5db%3Bborder-radius%3A8px%3Bpadding%3A11px%2016px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcolor%3A%231f2937%3Bcursor%3Apointer%3Btext-align%3Acenter%7D.tab.active%7Bbackground%3A%230f766e%3Bborder-color%3A%230f766e%3Bcolor%3A%23fff%7D.card%7Bbackground%3A%23fff%3Bborder%3A1px%20solid%20%23e5e7eb%3Bborder-radius%3A10px%3Bpadding%3A18px%2024px%3Bmargin-bottom%3A16px%3Bbox-shadow%3A0%201px%202px%20rgba(0%2C0%2C0%2C.04)%7D.ref%7Bfont-size%3A13px%3Bcolor%3A%236b7280%3Bmargin-bottom%3A12px%7D.ar%7Bdirection%3Artl%3Btext-align%3Aright%3Bfont-size%3A26px%3Bline-height%3A2%3Bcolor%3A%23111827%3Bmargin-bottom%3A14px%7D.tr%7Bfont-size%3A15px%3Bcolor%3A%23374151%3Bline-height%3A1.6%7D.tf%7Bdisplay%3Anone%3Bmargin-top%3A10px%3Bpadding-top%3A10px%3Bborder-top%3A1px%20dashed%20%23e5e7eb%3Bfont-size%3A13px%3Bcolor%3A%234b5563%7Dbody.mode-read%20.tr%2Cbody.mode-read%20.tf%7Bdisplay%3Anone%7Dbody.mode-tafseer%20.tf%7Bdisplay%3Ablock%7D.status%7Btext-align%3Acenter%3Bpadding%3A30px%3Bcolor%3A%236b7280%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%3E%3Cdiv%20class%3D%22wrap%22%3E%3Ch1%3E26.%20Surah%20Ash-Shu'ara%20(%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D8%A1)%3C%2Fh1%3E%3Cdiv%20class%3D%22tabs%22%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('read'%2Cthis)%22%3EReading%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%20active%22%20onclick%3D%22setMode('trans'%2Cthis)%22%3ETranslation%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22setMode('tafseer'%2Cthis)%22%3ETafseer%3C%2Fbutton%3E%3Cbutton%20class%3D%22tab%22%20onclick%3D%22toggleFS()%22%3EFull%20Screen%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cdiv%20id%3D%22list%22%3E%3Cdiv%20class%3D%22status%22%3ELoading%20all%20227%20ayahs...%3C%2Fdiv%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20setMode(m%2Cel)%7Bdocument.body.className%3Dm%3D%3D%3D'read'%3F'mode-read'%3Am%3D%3D%3D'tafseer'%3F'mode-tafseer'%3A''%3Bdocument.querySelectorAll('.tab').forEach((b%2Ci)%3D%3E%7Bif(i%3C3)b.classList.remove('active')%7D)%3Bel.classList.add('active')%7Dfunction%20toggleFS()%7Bif(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()%3D%3E%7B%7D)%3Belse%20document.exitFullscreen()%7Dfetch('https%3A%2F%2Fapi.alquran.cloud%2Fv1%2Fsurah%2F26%2Feditions%2Fquran-uthmani%2Cen.sahih%2Cen.maududi').then(r%3D%3Er.json()).then(d%3D%3E%7Bconst%20ar%3Dd.data%5B0%5D.ayahs%2Ctr%3Dd.data%5B1%5D.ayahs%2Ctf%3Dd.data%5B2%5D.ayahs%3Bdocument.getElementById('list').innerHTML%3Dar.map((a%2Ci)%3D%3E%60%3Cdiv%20class%3D%22card%22%3E%3Cdiv%20class%3D%22ref%22%3E26%3A%24%7Ba.numberInSurah%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22ar%22%3E%24%7Ba.text%7D%20(%24%7Ba.numberInSurah%7D)%3C%2Fdiv%3E%3Cdiv%20class%3D%22tr%22%3E%24%7Btr%5Bi%5D.text%7D%3C%2Fdiv%3E%3Cdiv%20class%3D%22tf%22%3E%24%7Btf%5Bi%5D.text%7D%3C%2Fdiv%3E%3C%2Fdiv%3E%60).join('')%7D).catch(()%3D%3E%7Bdocument.getElementById('list').innerHTML%3D'%3Cdiv%20class%3D%22status%22%3ECheck%20internet%20connection%20to%20load%20ayahs.%3C%2Fdiv%3E'%7D)%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E"  
+target="shuara-viewer">
+  Open Surah Ash-Shuara(Reading Mode, Translation &amp; Tafseer)
+</a>
+<iframe class="shuara-frame" name="shuara-viewer" title="Surah Ash-Shuara Reader"></iframe>
+<style>
+  .naml-link {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    background: #0d9488;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+  .naml-link:hover {
+    background: #0f766e;
+  }
+  .naml-frame {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-top: 0.75rem;
+    background: #f8fafc;
+  }
+</style>
+<style type="text/css">
+body{text-align: canter;}
+button{border-radius:10px; padding:10px; width:190px; font-weight:bold; font-size:25px}
+button a{text-docoration:none}
+</style>
+<button><a href="q2.html">Learn About Torah</a></button>
+</body>
+</html>
